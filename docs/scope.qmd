@@ -1,0 +1,72 @@
+---
+title: "Scope and limitations"
+description: "What the current ALIGN pharmaceutical publication includes, what remains separate, and how to interpret gaps."
+---
+
+ALIGN is a developing evidence-integration resource. Its purpose is to connect records about pharmaceuticals across sources while keeping the meaning and origin of each record visible.
+
+## What is in scope
+
+The consolidated model currently focuses on pharmaceuticals and evidence that can be linked to a pharmaceutical identity. It includes reviewed subsets of:
+
+- pharmaceutical names and identifiers;
+
+- global and national Essential Medicines Lists;
+
+- national marketing-authorization registers;
+
+- FDA application and product evidence as the first reference-authority source;
+
+- WHO-prequalified active ingredients and finished pharmaceutical products;
+
+- selected Phase II-or-later ClinicalTrials.gov studies; and
+
+- pharmaceutical records that overlap with the Impact Global Health collaboration extract.
+
+## What is monitored separately
+
+Some connected sources cover more than pharmaceuticals. WHO publishes prequalification resources for vaccines, diagnostics, vector-control products, and immunization devices. Impact Global Health also covers diagnostics, vaccines, biologics, devices, and other product types. ALIGN can capture these resources for future work, but the current consolidated pharmaceutical model does not force them into pharmaceutical tables.
+
+## What the evidence does not mean
+
+| Evidence in ALIGN | Safe interpretation | Do not infer |
+|---|---|---|
+| Essential-medicine entry | The pharmaceutical is a policy priority within a named list, edition, and context. | Current authorization, procurement, stock, use, or availability. |
+| Marketing authorization | An authority recorded a product or presentation under a particular status. | Authorization in another country, current availability, or clinical superiority. |
+| WHO prequalification | WHO assessed a named ingredient or product through the relevant programme. | Automatic authorization in every country. |
+| Clinical-study link | A selected study record was associated with the pharmaceutical under ALIGN rules. | Efficacy, safety, approval, or a positive study result. |
+| Product-development record | Another initiative tracks an overlapping candidate or product. | That every record is a pharmaceutical or that every candidate will reach the market. |
+
+## Current source snapshots
+
+| Source family | Current ALIGN material | Publication status |
+|---|---|---|
+| DrugBank | Licensed baseline exports; release context retained internally | Identity reference |
+| Essential Medicines Lists | WHO 23rd list (2023); Kenya 2023; Senegal 2022; South Africa 2025 source set | Captured and partly integrated |
+| National marketing authorization | Kenya PPB, South Africa SAHPRA, and Senegal ARP captures from March 2026 | Captured and partly integrated |
+| Global marketing authorization | openFDA/Drugs@FDA snapshot updated 12 August 2026 | FDA only; expansion planned |
+| WHO prequalification | WHO product-family captures from March 2026 | Pharmaceuticals integrated; other families separate |
+| ClinicalTrials.gov | Selected studies in the consolidated export dated July 2026 | Selected evidence set, not a full mirror |
+| Impact Global Health | Collaboration extract dated June 2026 | Pharmaceutical overlap integrated; other product types separate |
+
+Source websites can change after ALIGN captures them. A page update date is not the same as a source edition or data-capture date.
+
+## Important limitations
+
+- **Coverage is incomplete.** Absence from ALIGN is not evidence of global absence.
+
+- **Source counts are not directly comparable.** One row can mean a list entry, authorization presentation, application product, study, or development candidate.
+
+- **Sources update independently.** A current upstream record may be newer than the version used in ALIGN.
+
+- **Matching contains judgment.** Strong links can be automated, while conflicts and ambiguous records require review.
+
+- **The publication is evolving.** The source captures are larger than the reviewed subset in the consolidated data model.
+
+- **Third-party terms apply.** Some data, including DrugBank content, is licensed and cannot be republished freely.
+
+## Corrections and questions
+
+If a link appears incorrect, a source has moved, or an interpretation needs clarification, [open a documentation issue](https://github.com/souzajvp/ALIGN-drug-pipeline/issues/new). Do not include API keys, credentials, or sensitive data in a public issue.
+
+Continue with [how ALIGN works](pipeline/index.qmd) or review the [methods and technical reference](methods/index.qmd).

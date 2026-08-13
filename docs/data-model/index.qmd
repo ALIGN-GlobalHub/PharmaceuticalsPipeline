@@ -1,25 +1,93 @@
 ---
-title: "Relational data model"
-description: "How master records are normalized for analysis, export, and the dashboard."
+title: "What the ALIGN data contains"
+description: "A reader-centred guide to the connected pharmaceutical profiles and evidence published by ALIGN."
 date: last-modified
 ---
 
-The transformation layer in `data_model/` converts the pipeline's nested JSONL master records into a normalized DuckDB model and exports CSV tables for Datasette or Supabase.
+ALIGN publishes a connected evidence model. One pharmaceutical identity sits at the centre, while policy, authorization, prequalification, development, and clinical records remain separate around it.
 
-## Core entities
+## A pharmaceutical profile at a glance
 
-- `products`: canonical product records.
-- `product_membership`: source membership and match provenance.
-- `product_identifiers` and `product_synonyms`: normalized external identifiers and names.
-- `essential_medicines`, `market_authorization`, `product_qualification`, and `igh_membership`: source-facing relational marts.
-- `clinical_trials`, `clinical_trial_product_links`, `clinical_trial_terms`, `clinical_trial_results`, and `clinical_trial_raw`: consolidated clinical evidence.
+```{mermaid}
+%%| label: fig-pharmaceutical-profile
+%%| fig-cap: "One ALIGN pharmaceutical profile connects distinct evidence records without turning them into one undifferentiated status."
+flowchart TB
+    P["Pharmaceutical identity<br/>shared name and key"]
+    P --> N["Names and identifiers<br/>How can it be recognized?"]
+    P --> E["Essential-medicine evidence<br/>Where is it a policy priority?"]
+    P --> A["Authorization evidence<br/>Where is a product recorded?"]
+    P --> Q["WHO prequalification<br/>Is there a WHO quality signal?"]
+    P --> D["Development evidence<br/>Where is a candidate in development?"]
+    P --> C["Selected clinical studies<br/>How has it been investigated?"]
+```
 
-## Implementation sources
+This structure prevents a common error: treating every source row as a new pharmaceutical or collapsing different kinds of evidence into one status.
 
-- `data_model/schema/*.yaml` defines table contracts.
-- `data_model/build_data_model.py` creates the DuckDB model and CSV exports.
-- `data_model/views/create_views.sql` defines analytical and dashboard views.
-- `data_model/generate_supabase_schema.py` generates PostgreSQL/Supabase DDL.
+## Questions the data can support
 
-See [Master record schema](master-record-schema.qmd) for the upstream JSONL structure that feeds this layer.
+| Example question | Useful starting point | Important interpretation |
+|---|---|---|
+| Which source families mention a pharmaceutical? | Pharmaceutical summary or membership view | Coverage reflects the current ALIGN publication, not all evidence worldwide. |
+| Is it on a captured Essential Medicines List? | Essential-medicine evidence | List membership is not authorization or availability. |
+| Which captured countries have authorization records? | Authorization summary | One pharmaceutical can have several presentations and statuses. |
+| Is there WHO prequalification evidence? | Qualification evidence | Ingredients and finished products are different record types. |
+| Which selected studies are linked to it? | Clinical-study summary | A linked study does not prove efficacy or approval. |
+| What development context is available? | Impact Global Health membership | The collaboration contains several product types; ALIGN connects the pharmaceutical subset. |
 
+## How the publication is organized
+
+### Pharmaceutical identity
+
+The central pharmaceutical record supplies a stable key. Separate name and identifier records allow several source names or external codes to point to that identity while retaining their origin.
+
+### Evidence records
+
+List entries, authorizations, qualifications, applications, development records, and studies have their own tables because one pharmaceutical can have many of each. Each table documents what one row represents.
+
+### Analytical views
+
+Views assemble common combinations for dashboards and analysis, such as pharmaceutical coverage, authorization summaries, clinical-study summaries, and missingness. A view is useful only when its grouping matches the research question.
+
+## Current publication scale
+
+The consolidated export dated July 2026 contains 45 pharmaceutical identities and reviewed evidence subsets linked to them. The upstream source captures are substantially larger. This difference is expected while integration and review progress, but it means that source capture counts and published-model counts answer different questions.
+
+![Published tables and views contain different row counts because one row represents a different object in each.](../assets/figures/relational-object-row-counts.png){#fig-relational-row-counts fig-alt="Horizontal bars on a logarithmic scale compare row counts for selected ALIGN tables and views; differences reflect what one row represents." width="100%"}
+
+## Start with the right level of detail
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.next-step-card}
+### [Request API access and run examples](api.qmd)
+
+Use the Supabase interface from R or Python. Anonymous access is not currently available.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.next-step-card}
+### [Inspect the technical data model](technical-model.qmd)
+
+Review table relationships, keys, and guidance for joining the evidence correctly.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.next-step-card}
+### [Browse the table dictionary](tables/index.qmd)
+
+See what one row means, interpretation warnings, relationships, and column definitions for every public table.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.next-step-card}
+### [Review scope and limitations](../scope.qmd)
+
+Understand what is integrated, monitored separately, planned, or incomplete.
+:::
+:::
+
+:::

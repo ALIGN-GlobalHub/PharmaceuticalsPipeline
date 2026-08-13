@@ -1,0 +1,45 @@
+---
+title: "product_synonyms"
+description: "Schema and data dictionary for the product_synonyms table."
+toc: true
+---
+
+Original and normalized product names with provenance.
+
+## Why this table exists
+
+Stores original and normalized names used to recognize a pharmaceutical across sources.
+
+**One row means:** product–name assertion.
+
+**Example question:** Which names or spellings have been associated with this pharmaceutical?
+
+::: {.callout-warning title="Interpretation warning"}
+A retained name is search evidence and may not be an authoritative preferred name.
+:::
+
+- **Domain:** Identity
+- **Related concept or source:** [Read the explanatory page](../technical-model.qmd)
+- **Related method:** [Read the technical method](../../methods/names-identifiers.qmd)
+
+## Columns
+
+| Column | Type | Primary key | Meaning |
+|---|---|:---:|---|
+| `id` | `VARCHAR` | Yes | Primary key. |
+| `canonical_key` | `VARCHAR` | No | Foreign key to `products.canonical_key` unless this is the products table. |
+| `value` | `VARCHAR` | No | Reported outcome or analysis value; interpret with unit and context fields. |
+| `source` | `VARCHAR` | No | Database, list, authority, or process that supplied the value. |
+| `match_method` | `VARCHAR` | No | Evidence rule that produced the accepted link. |
+| `match_phase` | `VARCHAR` | No | Resolution pass in which the assertion was accepted. |
+| `normalized` | `BOOLEAN` | No | Name transformed for consistent search and comparison while retaining the original value. |
+| `language` | `VARCHAR` | No | Source or pipeline value for language; interpret within this table's row definition. |
+| `llm_normalized` | `BOOLEAN` | No | Source or pipeline value for llm normalized; interpret within this table's row definition. |
+| `original_value` | `VARCHAR` | No | Value exactly as retained from the source before normalization. |
+| `normalized_value` | `VARCHAR` | No | Source value transformed into the common comparison form. |
+
+## Relationships
+
+`canonical_key` is the product-level join to [`products`](products.qmd).
+
+Return to the [table dictionary](index.qmd) or review the [technical data model](../technical-model.qmd).

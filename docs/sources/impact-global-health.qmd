@@ -1,0 +1,69 @@
+---
+title: "Impact Global Health"
+description: "Cross-initiative product-development evidence connected to the pharmaceutical subset tracked by ALIGN."
+date: last-modified
+---
+
+<span class="status-current">Cross-initiative collaboration</span>
+
+## What this initiative is
+
+[Impact Global Health](https://www.impactglobalhealth.org/) is a separate global health research organization. Its [product pipeline portal](https://pipeline.impactglobalhealth.org/) tracks approved products and candidates in development across neglected diseases, emerging infectious diseases, and women's health.
+
+The portal covers several product types, including pharmaceuticals, diagnostics, vaccines, biologics, devices, dietary supplements, microbicides, and vector-control products. ALIGN connects only the pharmaceutical subset relevant to its current model.
+
+## Why the collaboration matters
+
+Authorization registers and Essential Medicines Lists mainly describe products that have reached later policy or regulatory stages. Impact Global Health adds a view of candidates earlier in development and the organizations, indications, technologies, targets, and challenges associated with them.
+
+The collaboration therefore joins two complementary views:
+
+- Impact Global Health remains the source of product-development evidence; and
+
+- ALIGN connects overlapping pharmaceuticals to identity, policy, authorization, WHO prequalification, and selected clinical evidence.
+
+Neither initiative replaces the other's terminology, ownership, or methods.
+
+## Current captured scope
+
+The collaboration extract dated June 2026 contains **2,264 records across all product types**. Pharmaceuticals are the largest single product group, but the extract also contains diagnostics, vaccines, biologics, and other health products.
+
+![The current collaboration extract spans several development stages and includes product types beyond pharmaceuticals.](../assets/figures/sources/impact-global-health-stages.svg){#fig-impact-global-health-stages fig-alt="Horizontal bars show development stages across 2,264 records in the Impact Global Health collaboration extract; the figure includes all product types, not only pharmaceuticals." width="100%"}
+
+This figure describes the full extract. It should not be read as the stage distribution of pharmaceuticals already connected to ALIGN.
+
+## What ALIGN captures
+
+For records within the collaboration scope, ALIGN retains:
+
+- the original candidate or product name;
+
+- global health area and disease;
+
+- product category and development stage;
+
+- developers and indication;
+
+- target, mechanism, test format, and technology type;
+
+- reported preclinical evidence, challenges, and recent updates; and
+
+- the evidence used to connect the record to an ALIGN pharmaceutical.
+
+## What this evidence does not mean
+
+- Not every Impact Global Health record is a pharmaceutical.
+
+- A development-stage record does not predict approval or availability.
+
+- An unresolved collaboration record does not automatically create a new ALIGN pharmaceutical.
+
+- The collaboration extract is a dated snapshot; current portal information may be newer.
+
+The [Impact Global Health methodology](https://cdn.impactglobalhealth.org/media/Methodology%20of%20the%20Infectious%20Disease%20R%26D%20Tracker.pdf) describes how its pipeline evidence is identified and reviewed.
+
+::: {.page-paths}
+**Related:** [How the collaboration fits into ALIGN](../pipeline/index.qmd#cross-initiative-collaboration) · [Impact Global Health product pipeline](https://pipeline.impactglobalhealth.org/)
+
+<span class="technical-label">Technical detail</span> [Cross-initiative decision rules](../methods/source-rules.qmd#impact-global-health) · [`igh_membership` table](../data-model/tables/igh_membership.qmd)
+:::

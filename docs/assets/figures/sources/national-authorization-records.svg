@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1100" height="440" viewBox="0 0 1100 440">
+<title id="title">National authorization source rows captured in March 2026</title>
+<desc id="desc">Registers differ in scope and row definition; counts are not measures of regulatory performance or market size.</desc>
+<style>text{font-family:Inter,Helvetica Neue,Arial,sans-serif}</style>
+<text x="550.0" y="38" text-anchor="middle" font-size="25" font-weight="700" fill="#27343b">National authorization source rows captured in March 2026</text>
+<text x="339" y="137" text-anchor="end" font-size="16" fill="#27343b">South Africa — SAHPRA</text>
+<line x1="355" y1="155" x2="990" y2="155" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="123" width="635.0" height="36" rx="3" fill="#477c95"/>
+<text x="1000.0" y="148" font-size="16" font-weight="700" fill="#27343b">20,838</text>
+<text x="339" y="205" text-anchor="end" font-size="16" fill="#27343b">Senegal — ARP</text>
+<line x1="355" y1="223" x2="990" y2="223" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="191" width="227.3" height="36" rx="3" fill="#477c95"/>
+<text x="594.3" y="216" font-size="16" font-weight="700" fill="#27343b">7,458</text>
+<text x="339" y="273" text-anchor="end" font-size="16" fill="#27343b">Kenya — PPB</text>
+<line x1="355" y1="291" x2="990" y2="291" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="259" width="77.0" height="36" rx="3" fill="#477c95"/>
+<text x="444.0" y="284" font-size="16" font-weight="700" fill="#27343b">2,528</text>
+<text x="355" y="402" font-size="14" fill="#52636d">Registers differ in scope and row definition; counts are not measures of regulatory</text>
+<text x="355" y="420" font-size="14" fill="#52636d">performance or market size.</text>
+</svg>

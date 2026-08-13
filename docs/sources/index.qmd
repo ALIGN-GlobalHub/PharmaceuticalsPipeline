@@ -1,15 +1,56 @@
 ---
-title: "Data sources"
-description: "Provenance, capture, and metadata for upstream ALIGN datasets."
+title: "Where the evidence comes from"
+description: "The databases, policy lists, regulatory registers, study records, and partner resources connected by ALIGN."
 ---
 
-Source documentation explains what ALIGN ingests, where the data originates, how it is captured, and which identifiers or assertions it contributes to the canonical registry.
+No single database can describe a pharmaceutical from identity through policy, authorization, quality assurance, research, and development. ALIGN uses several source families because each answers a different question.
 
-## Current source documentation
+## Source catalogue
 
-- [DrugBank](drugbank.qmd): product baseline, identifiers, vocabulary, and `drugbank_type` provenance.
-- [National regulatory authorities](national-regulatory-authorities.qmd): capture and harmonization for Kenya, Senegal, and South Africa.
-- [WHO prequalification](who-prequalification.qmd): product categories, downloads, and dataset inventory.
+| Reader's question | Evidence source | Current ALIGN status |
+|---|---|---|
+| What names and identifiers help recognize the pharmaceutical? | [DrugBank](drugbank.qmd) | <span class="status-current">Identity reference</span> Licensed baseline |
+| Is it a stated policy priority? | [Essential Medicines Lists](essential-medicines-lists.qmd) | <span class="status-current">Captured</span> WHO and three national scopes |
+| Is a product or presentation recorded by a national authority? | [National marketing authorization](national-marketing-authorization.qmd) | <span class="status-current">Captured</span> Kenya, South Africa, Senegal |
+| Is there reference-authority authorization evidence? | [Global marketing authorization](global-marketing-authorization.qmd) | <span class="status-current">Current</span> FDA <span class="status-planned">Planned</span> more authorities |
+| Has WHO assessed an ingredient or finished product? | [WHO prequalification](who-prequalification.qmd) | <span class="status-current">Integrated</span> API and finished products <span class="status-monitored">Separate</span> other families |
+| How is the pharmaceutical being studied? | [ClinicalTrials.gov](clinical-trials.qmd) | <span class="status-current">Selected set</span> Phase II or later |
+| Where does a partner initiative place it in development? | [Impact Global Health](impact-global-health.qmd) | <span class="status-current">Collaboration</span> Pharmaceutical overlap |
 
-Additional source pages will be promoted from `reports/` after their extraction workflows no longer depend on workstation-specific paths or live network access during site rendering.
+## Why the sources remain separate
 
+Each record keeps the meaning assigned by its publisher. ALIGN does not convert an essential-medicine entry into an authorization, treat a clinical study as proof of efficacy, or treat WHO prequalification as permission to market in every country.
+
+The value comes from examining the signals together while preserving their differences.
+
+## How to read the source pages
+
+Every page explains:
+
+- what the source is and the question it answers;
+
+- why ALIGN uses it;
+
+- the current captured scope and date;
+
+- what one source row represents;
+
+- what ALIGN retains;
+
+- what the evidence does not mean; and
+
+- where to find the source and the technical integration method.
+
+::: {.callout-warning title="Counts are not rankings"}
+Source-row counts should not be used to rank countries, authorities, or programmes. The sources publish different objects at different levels of detail. One pharmaceutical can also produce several rows for formulations, strengths, applications, presentations, or studies.
+:::
+
+## Shared provenance standard
+
+Where available, ALIGN retains the publisher, source name, record URL or identifier, original pharmaceutical name, capture date, and edition or release context. Readers should return to the official source when a current policy, clinical, procurement, or regulatory decision depends on a record.
+
+::: {.page-paths}
+**Continue:** [How ALIGN connects records](../integration/index.qmd) · [Scope and limitations](../scope.qmd)
+
+<span class="technical-label">Technical detail</span> [Source-specific decision rules](../methods/source-rules.qmd) · [Table dictionary](../data-model/tables/index.qmd)
+:::

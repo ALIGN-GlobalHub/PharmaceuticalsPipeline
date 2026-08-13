@@ -1,0 +1,90 @@
+---
+title: "API access and examples"
+description: "How to request access to the ALIGN Supabase API and query a publication view from R or Python."
+---
+
+## Access status
+
+The ALIGN API is provided through Supabase. It is not open for anonymous public access. To request a key and confirm which views are available for your use case, [open an API-access request](https://github.com/souzajvp/ALIGN-drug-pipeline/issues/new?title=ALIGN%20API%20access%20request&labels=documentation).
+
+Do not put credentials or sensitive project information in the public issue. A project maintainer can provide a private follow-up route.
+
+::: {.callout-important title="Protect your key"}
+Keep API keys outside shared scripts, notebooks, screenshots, and version control. The examples use `KEY_HERE` as a placeholder.
+:::
+
+## Example endpoint
+
+These examples request five rows from `vw_dashboard_product_disease`, a publication view that combines pharmaceutical and disease-level evidence for dashboard use.
+
+The base URL is:
+
+```text
+https://hmajnirczxsqhqfhsygc.supabase.co/rest/v1/
+```
+
+## R
+
+```r
+library(httr2)
+
+supabase_url <- "https://hmajnirczxsqhqfhsygc.supabase.co"
+supabase_key <- "KEY_HERE"
+
+req <- request(paste0(
+  supabase_url,
+  "/rest/v1/vw_dashboard_product_disease?select=*&limit=5"
+)) |>
+  req_headers(
+    apikey = supabase_key,
+    Authorization = paste("Bearer", supabase_key)
+  )
+
+resp <- req_perform(req)
+data <- resp_body_json(resp, simplifyVector = TRUE)
+
+library(tidyverse)
+data |> select(2)
+```
+
+## Python
+
+```python
+import requests
+
+supabase_url = "https://hmajnirczxsqhqfhsygc.supabase.co"
+supabase_key = "KEY_HERE"
+
+response = requests.get(
+    f"{supabase_url}/rest/v1/vw_dashboard_product_disease",
+    headers={
+        "apikey": supabase_key,
+        "Authorization": f"Bearer {supabase_key}",
+    },
+    params={"select": "*", "limit": 5},
+    timeout=30,
+)
+response.raise_for_status()
+data = response.json()
+
+for row in data:
+    print(row)
+```
+
+## Selecting and filtering fields
+
+Supabase's REST interface supports column selection and filtering through query parameters. For example, `select=canonical_key,product_name` requests only two fields, while supported comparison operators can restrict rows. The credential response should identify the views and fields approved for the requester's use case.
+
+## Before interpreting a result
+
+- Check what one row in the selected view represents.
+
+- Confirm the publication date or version provided with access.
+
+- Use source-specific status and date fields rather than assuming a connection is current everywhere.
+
+- Consult the [table dictionary](tables/index.qmd) and [technical data model](technical-model.qmd) before joining base tables.
+
+## Access expectations still to be formalized
+
+The public documentation does not yet define service-level support, rate limits, credential lifetime, or reuse terms. These should be confirmed during access review and published before anonymous access is considered.

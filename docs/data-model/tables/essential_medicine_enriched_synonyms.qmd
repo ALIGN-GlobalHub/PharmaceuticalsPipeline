@@ -1,0 +1,47 @@
+---
+title: "essential_medicine_enriched_synonyms"
+description: "Schema and data dictionary for the essential_medicine_enriched_synonyms table."
+toc: true
+---
+
+Names discovered while resolving essential-medicine entries.
+
+## Why this table exists
+
+Retains name variants discovered while resolving Essential Medicines List entries.
+
+**One row means:** enriched EML synonym.
+
+**Example question:** Which generated or terminology-supported names assisted an Essential Medicines List search?
+
+::: {.callout-warning title="Interpretation warning"}
+This is matching-support data, not an additional policy-list entry.
+:::
+
+- **Domain:** Policy
+- **Related concept or source:** [Read the explanatory page](../../sources/essential-medicines-lists.qmd)
+- **Related method:** [Read the technical method](../../methods/names-identifiers.qmd)
+
+## Columns
+
+| Column | Type | Primary key | Meaning |
+|---|---|:---:|---|
+| `id` | `VARCHAR` | Yes | Primary key. |
+| `canonical_key` | `VARCHAR` | No | Foreign key to `products.canonical_key` unless this is the products table. |
+| `scope` | `VARCHAR` | No | Named list, authority, or source scope. |
+| `value` | `VARCHAR` | No | Reported outcome or analysis value; interpret with unit and context fields. |
+| `source` | `VARCHAR` | No | Database, list, authority, or process that supplied the value. |
+| `via` | `VARCHAR` | No | Intermediate evidence route or lookup service used to obtain the record. |
+| `rxcui` | `VARCHAR` | No | RxNorm concept identifier returned or supplied for the pharmaceutical expression. |
+| `tty` | `VARCHAR` | No | Source or pipeline value for tty; interpret within this table's row definition. |
+| `source_vocab` | `VARCHAR` | No | Vocabulary or terminology system that supplied the identifier or name. |
+| `normalized` | `BOOLEAN` | No | Name transformed for consistent search and comparison while retaining the original value. |
+| `llm_normalized` | `BOOLEAN` | No | Source or pipeline value for llm normalized; interpret within this table's row definition. |
+| `original_value` | `VARCHAR` | No | Value exactly as retained from the source before normalization. |
+| `normalized_value` | `VARCHAR` | No | Source value transformed into the common comparison form. |
+
+## Relationships
+
+`canonical_key` is the product-level join to [`products`](products.qmd).
+
+Return to the [table dictionary](index.qmd) or review the [technical data model](../technical-model.qmd).

@@ -1,0 +1,30 @@
+---
+title: "Methods and technical reference"
+description: "Technical documentation for source integration, pharmaceutical matching, validation, publication, schemas, and API access."
+---
+
+These pages explain how ALIGN produces the evidence described in the reader-facing documentation. They assume familiarity with structured data and use the implementation vocabulary defined in the [glossary](../glossary.qmd).
+
+## Process and identity
+
+- [One integration cycle](../pipeline/process.qmd) — capture, harmonization, matching, review, validation, and publication.
+
+- [Names, identifiers, and search](names-identifiers.qmd) — normalization, terminology systems, conflicts, and evidence strength.
+
+- [Source-specific decision rules](source-rules.qmd) — how policy, authorization, WHO, clinical, and partner records differ.
+
+- [Validation and governance](validation-governance.qmd) — required checks, human review, corrections, and release evidence.
+
+## Publication and access
+
+- [Technical data model](../data-model/technical-model.qmd) — keys, relationships, and join guidance.
+
+- [Table dictionary](../data-model/tables/index.qmd) — generated documentation for every public consolidated table.
+
+- [API access and examples](../data-model/api.qmd) — Supabase endpoint patterns in R and Python.
+
+## Code and contributor context
+
+Technical pages describe behavioural contracts rather than promising that one particular function or intermediate file will remain permanent. The current repository implementation can be inspected through the [project source](https://github.com/souzajvp/ALIGN-drug-pipeline). Source and schema changes should be reviewed together with their tests, output reconciliation, and rendered documentation.
+
+For the public explanation of why the methods matter, return to [How ALIGN works](../pipeline/index.qmd).

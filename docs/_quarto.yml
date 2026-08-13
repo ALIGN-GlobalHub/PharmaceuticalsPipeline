@@ -2,14 +2,28 @@ project:
   type: website
   output-dir: _site
   execute-dir: project
+  render:
+    - index.qmd
+    - scope.qmd
+    - glossary.qmd
+    - pipeline/index.qmd
+    - pipeline/process.qmd
+    - sources/*.qmd
+    - integration/index.qmd
+    - data-model/index.qmd
+    - data-model/technical-model.qmd
+    - data-model/api.qmd
+    - data-model/tables/*.qmd
+    - methods/*.qmd
 
 website:
-  title: "ALIGN Pharmaceuticals Pipeline"
-  description: "Public documentation for the ALIGN pharmaceuticals evidence pipeline."
+  title: "ALIGN Pharmaceutical Pipeline"
+  description: "Documentation for the ALIGN pharmaceutical evidence pipeline."
   site-url: https://align-globalhub.github.io/PharmaceuticalsPipeline/
   repo-url: https://github.com/ALIGN-GlobalHub/PharmaceuticalsPipeline
   repo-subdir: docs
-  repo-actions: [edit, source, issue]
+  repo-actions: [issue]
+  favicon: assets/favicon.svg
   page-navigation: true
   search: true
   navbar:
@@ -17,26 +31,52 @@ website:
       - href: index.qmd
         text: Home
       - href: pipeline/index.qmd
-        text: Pipeline
+        text: How it works
       - href: sources/index.qmd
         text: Sources
       - href: integration/index.qmd
-        text: Integration
+        text: Connecting records
       - href: data-model/index.qmd
-        text: Data model
+        text: Explore data
+      - href: methods/index.qmd
+        text: Methods
   sidebar:
     style: docked
     collapse-level: 1
     contents:
       - index.qmd
-      - section: "Pipeline"
-        contents: pipeline/*
-      - section: "Data sources"
-        contents: sources/*
-      - section: "Integration and matching"
-        contents: integration/*
-      - section: "Data model"
-        contents: data-model/*
+      - section: "Start here"
+        contents:
+          - pipeline/index.qmd
+          - scope.qmd
+          - glossary.qmd
+      - href: sources/index.qmd
+        text: "Where the evidence comes from"
+      - section: "Evidence sources"
+        contents:
+          - sources/drugbank.qmd
+          - sources/essential-medicines-lists.qmd
+          - sources/national-marketing-authorization.qmd
+          - sources/global-marketing-authorization.qmd
+          - sources/who-prequalification.qmd
+          - sources/clinical-trials.qmd
+          - sources/impact-global-health.qmd
+      - href: integration/index.qmd
+        text: "How ALIGN connects records"
+      - section: "Explore and use the data"
+        contents:
+          - data-model/index.qmd
+          - data-model/api.qmd
+      - section: "Methods and technical reference"
+        contents:
+          - methods/index.qmd
+          - pipeline/process.qmd
+          - methods/names-identifiers.qmd
+          - methods/source-rules.qmd
+          - methods/validation-governance.qmd
+          - data-model/technical-model.qmd
+          - section: "Table dictionary"
+            contents: data-model/tables/*
   page-footer:
     left: "ALIGN Consortium"
     right: "Built with [Quarto](https://quarto.org/)"
@@ -49,15 +89,15 @@ format:
     toc: true
     toc-depth: 3
     code-fold: true
-    code-tools: true
+    code-tools: false
     anchor-sections: true
     link-external-newwindow: true
+    lightbox: true
 
-# Public documentation must render without raw or licensed pipeline data.
-# Executable reports can be added later only with explicitly public fixtures.
 execute:
   enabled: false
   echo: false
   warning: false
   message: false
 
+jupyter: python3

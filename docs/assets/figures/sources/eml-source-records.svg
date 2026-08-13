@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1100" height="508" viewBox="0 0 1100 508">
+<title id="title">Essential-medicine source rows by captured scope</title>
+<desc id="desc">Source rows are not deduplicated pharmaceuticals and are not directly comparable across lists.</desc>
+<style>text{font-family:Inter,Helvetica Neue,Arial,sans-serif}</style>
+<text x="550.0" y="38" text-anchor="middle" font-size="25" font-weight="700" fill="#27343b">Essential-medicine source rows by captured scope</text>
+<text x="339" y="127" text-anchor="end" font-size="16" fill="#27343b">South Africa — 2025 source</text>
+<text x="339" y="147" text-anchor="end" font-size="16" fill="#27343b">set</text>
+<line x1="355" y1="155" x2="990" y2="155" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="123" width="635.0" height="36" rx="3" fill="#477c95"/>
+<text x="1000.0" y="148" font-size="16" font-weight="700" fill="#27343b">3,262</text>
+<text x="339" y="205" text-anchor="end" font-size="16" fill="#27343b">WHO — 23rd list, 2023</text>
+<line x1="355" y1="223" x2="990" y2="223" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="191" width="308.4" height="36" rx="3" fill="#477c95"/>
+<text x="675.4" y="216" font-size="16" font-weight="700" fill="#27343b">1,584</text>
+<text x="339" y="273" text-anchor="end" font-size="16" fill="#27343b">Kenya — 2023</text>
+<line x1="355" y1="291" x2="990" y2="291" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="259" width="252.3" height="36" rx="3" fill="#477c95"/>
+<text x="619.3" y="284" font-size="16" font-weight="700" fill="#27343b">1,296</text>
+<text x="339" y="341" text-anchor="end" font-size="16" fill="#27343b">Senegal — 2022</text>
+<line x1="355" y1="359" x2="990" y2="359" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="327" width="148.5" height="36" rx="3" fill="#477c95"/>
+<text x="515.5" y="352" font-size="16" font-weight="700" fill="#27343b">763</text>
+<text x="355" y="470" font-size="14" fill="#52636d">Source rows are not deduplicated pharmaceuticals and are not directly comparable across</text>
+<text x="355" y="488" font-size="14" fill="#52636d">lists.</text>
+</svg>

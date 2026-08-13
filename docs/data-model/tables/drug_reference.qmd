@@ -1,0 +1,40 @@
+---
+title: "drug_reference"
+description: "Schema and data dictionary for the drug_reference table."
+toc: true
+---
+
+DrugBank accessions and product classifications linked to canonical products.
+
+## Why this table exists
+
+Links the shared pharmaceutical identity to licensed DrugBank accessions and categories.
+
+**One row means:** DrugBank reference assertion.
+
+**Example question:** Which DrugBank references contribute to this pharmaceutical's identity baseline?
+
+::: {.callout-warning title="Interpretation warning"}
+DrugBank category membership is not marketing authorization or current availability.
+:::
+
+- **Domain:** Identity
+- **Related concept or source:** [Read the explanatory page](../../sources/drugbank.qmd)
+- **Related method:** [Read the technical method](../../methods/names-identifiers.qmd)
+
+## Columns
+
+| Column | Type | Primary key | Meaning |
+|---|---|:---:|---|
+| `id` | `VARCHAR` | Yes | Primary key. |
+| `canonical_key` | `VARCHAR` | No | Foreign key to `products.canonical_key` unless this is the products table. |
+| `drugbank_id` | `VARCHAR` | No | Source or pipeline value for drugbank id; interpret within this table's row definition. |
+| `drugbank_type` | `VARCHAR` | No | DrugBank pharmaceutical-type category retained from the licensed source. |
+| `drug_type` | `VARCHAR` | No | Pharmaceutical type retained from the identity baseline. |
+| `original_name` | `VARCHAR` | No | Name exactly as represented by the upstream source. |
+
+## Relationships
+
+`canonical_key` is the product-level join to [`products`](products.qmd).
+
+Return to the [table dictionary](index.qmd) or review the [technical data model](../technical-model.qmd).

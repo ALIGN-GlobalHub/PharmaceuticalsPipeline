@@ -1,0 +1,80 @@
+---
+title: "Glossary"
+description: "Plain-language definitions for terms used across the ALIGN pharmaceutical documentation."
+---
+
+This glossary gives the meaning used in the ALIGN documentation. A term may have a more specific definition in the system that issues it.
+
+## Evidence and pipeline terms
+
+**Canonical pharmaceutical**  
+One ALIGN record intended to represent the same underlying pharmaceutical across connected sources. *Canonical* means that other records can point to this shared identity; it does not mean that ALIGN replaces official source names.
+
+**Evidence source**  
+A database, list, register, partner resource, or study system from which ALIGN captures records.
+
+**Harmonization**  
+Putting differently named or structured source fields into a common form while retaining the original values.
+
+**Horizon scanning**  
+The structured, repeated observation of emerging and established pharmaceuticals so that changes, gaps, and promising candidates can be noticed earlier.
+
+**Matching or identity resolution**  
+Deciding whether two records refer to the same underlying pharmaceutical.
+
+**Name variant**  
+Another name, spelling, abbreviation, brand, ingredient expression, or written form that may help locate a pharmaceutical. A name variant is search evidence, not proof by itself.
+
+**Provenance**  
+Where a record came from, when it was captured, and which original value or identifier supported its connection to ALIGN.
+
+**Record grain**  
+What one row represents. For example, one row may represent a pharmaceutical, a list membership, an authorization presentation, or a clinical study.
+
+**Source record**  
+The original item published by an upstream source. Technical pages may also call this a *source assertion* because it records what that source says.
+
+## Policy and regulatory terms
+
+**Active pharmaceutical ingredient (API)**  
+The substance in a pharmaceutical product that produces its intended effect. WHO can prequalify sources of active ingredients separately from finished products.
+
+**Essential Medicines List (EML)**  
+A policy list of medicines considered priorities for a population or health system. Inclusion does not by itself show authorization, stock, procurement, or use.
+
+**Finished pharmaceutical product (FPP)**  
+A product in its final dosage form, such as a tablet of a particular strength, ready for supply or use.
+
+**Marketing authorization**  
+A regulatory authority's permission or registration for a specific product or presentation within its jurisdiction and under its recorded status.
+
+**WHO prequalification**  
+An international assessment process for priority health products. It is a quality-assurance signal and is distinct from national marketing authorization.
+
+**WHO-Listed Authority (WLA)**  
+A regulatory authority or regional system documented by WHO as meeting requirements for a stated scope after benchmarking and performance evaluation.
+
+## Identifier and terminology systems
+
+**ATC code**  
+A code from the Anatomical Therapeutic Chemical classification system that groups medicines by the organs or systems on which they act and their therapeutic, pharmacological, and chemical properties.
+
+**CAS number**  
+An identifier assigned by the Chemical Abstracts Service to a chemical substance.
+
+**NCT identifier**  
+The identifier assigned to a study registered in ClinicalTrials.gov.
+
+**NDC**  
+The U.S. National Drug Code, used to identify marketed drug products and packages in the United States.
+
+**RxCUI**  
+An identifier for a concept in RxNorm, the U.S. National Library of Medicine terminology for normalized clinical drug names.
+
+**UMLS**  
+The Unified Medical Language System, which connects concepts and terms across many biomedical vocabularies.
+
+**UNII**  
+A Unique Ingredient Identifier assigned by the U.S. FDA substance-registration system.
+
+For details on how these systems support search without becoming automatic proof, see [names, identifiers, and search](methods/names-identifiers.qmd).

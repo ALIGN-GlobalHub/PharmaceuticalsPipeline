@@ -1,19 +1,32 @@
 /*-- scss:defaults --*/
-$primary: #012169;
-$link-color: #00539b;
-$body-color: #2f2f2f;
+$primary: #173f5f;
+$link-color: #176b87;
+$body-color: #27343b;
 $body-bg: #ffffff;
 $font-family-sans-serif: "Inter", "Helvetica Neue", Arial, sans-serif;
 $headings-font-weight: 700;
+$table-border-color: #d8e1e6;
+$secondary: #477c95;
 
 /*-- scss:rules --*/
 .navbar {
-  border-bottom: 3px solid #00539b;
+  border-bottom: 3px solid #176b87;
+  box-shadow: 0 2px 10px rgba(23, 63, 95, 0.08);
 }
 
 .sidebar-title {
-  color: #012169;
+  color: #173f5f;
   font-weight: 700;
+}
+
+.sidebar-item-text,
+.sidebar-item-text a {
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.sidebar-menu-container {
+  overflow-x: hidden;
 }
 
 .callout.callout-style-default {
@@ -35,6 +48,139 @@ main ul > li:last-child {
 }
 
 .quarto-title-banner {
-  background: linear-gradient(120deg, #012169, #00539b);
+  background: linear-gradient(120deg, #173f5f, #176b87);
   color: #ffffff;
+}
+
+h2 {
+  border-bottom: 1px solid #d8e1e6;
+  padding-bottom: 0.3rem;
+}
+
+.hero-panel {
+  background: linear-gradient(135deg, #edf6f7 0%, #f7fafb 58%, #eef3f8 100%);
+  border: 1px solid #cddde3;
+  border-left: 6px solid #176b87;
+  border-radius: 0.65rem;
+  margin: 0 0 2rem;
+  padding: 1.5rem 1.65rem;
+}
+
+.hero-panel p:last-child {
+  margin-bottom: 0;
+}
+
+.reader-card,
+.evidence-card,
+.next-step-card {
+  background: #ffffff;
+  border: 1px solid #d8e1e6;
+  border-radius: 0.55rem;
+  box-shadow: 0 2px 8px rgba(39, 52, 59, 0.06);
+  height: 100%;
+  padding: 1rem 1.15rem;
+}
+
+.reader-card h3,
+.evidence-card h3,
+.next-step-card h3 {
+  color: #173f5f;
+  margin-top: 0;
+}
+
+.status-current,
+.status-monitored,
+.status-planned,
+.technical-label {
+  border-radius: 999px;
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  margin-right: 0.35rem;
+  padding: 0.18rem 0.62rem;
+  text-transform: uppercase;
+}
+
+.status-current {
+  background: #dff1e8;
+  color: #205b3a;
+}
+
+.status-monitored {
+  background: #e6f0f6;
+  color: #244f69;
+}
+
+.status-planned {
+  background: #f3ead4;
+  color: #6c5521;
+}
+
+.technical-label {
+  background: #eeeaf5;
+  color: #51406d;
+}
+
+.plain-definition {
+  background: #f7fafb;
+  border-left: 4px solid #477c95;
+  margin: 1.25rem 0;
+  padding: 0.85rem 1rem;
+}
+
+.page-paths {
+  border-top: 1px solid #d8e1e6;
+  margin-top: 2rem;
+  padding-top: 1rem;
+}
+
+.snapshot-note {
+  color: #52636d;
+  font-size: 0.9rem;
+}
+
+main table {
+  font-size: 0.94rem;
+}
+
+main td,
+main th {
+  vertical-align: top;
+}
+
+figure img,
+.quarto-figure img {
+  background: #ffffff;
+  border: 1px solid #d8e1e6;
+  padding: 0.35rem;
+}
+
+.figure-caption {
+  color: #52636d;
+}
+
+table thead {
+  background: #eef4f6;
+}
+
+pre.sourceCode {
+  border-left: 4px solid #477c95;
+}
+
+/* Keep expanded figures focused on the visual; page captions remain below figures. */
+.glightbox-clean .gslide-description,
+.glightbox-container .gslide-description {
+  display: none !important;
+}
+
+.glightbox-container .gslide-media {
+  max-width: 94vw !important;
+}
+
+#glightbox-body .gslide-image img[src$=".svg"] {
+  width: auto !important;
+  height: auto !important;
+  max-width: 90vw !important;
+  max-height: 82vh !important;
 }

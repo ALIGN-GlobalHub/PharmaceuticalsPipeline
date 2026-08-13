@@ -1,0 +1,38 @@
+---
+title: "rxnorm_enrichment"
+description: "Schema and data dictionary for the rxnorm_enrichment table."
+toc: true
+---
+
+RxCUI lookup responses retained for traceability.
+
+## Why this table exists
+
+Retains terminology lookup evidence used while searching unresolved pharmaceutical names.
+
+**One row means:** retained RxNorm enrichment.
+
+**Example question:** Which RxNorm concept was returned for a search expression?
+
+::: {.callout-warning title="Interpretation warning"}
+A terminology lookup response is candidate evidence, not automatic proof of equivalence.
+:::
+
+- **Domain:** Identity
+- **Related concept or source:** [Read the explanatory page](../../glossary.qmd#identifier-and-terminology-systems)
+- **Related method:** [Read the technical method](../../methods/names-identifiers.qmd)
+
+## Columns
+
+| Column | Type | Primary key | Meaning |
+|---|---|:---:|---|
+| `id` | `VARCHAR` | Yes | Primary key. |
+| `canonical_key` | `VARCHAR` | No | Foreign key to `products.canonical_key` unless this is the products table. |
+| `rxcui` | `VARCHAR` | No | RxNorm concept identifier returned or supplied for the pharmaceutical expression. |
+| `raw_json` | `VARCHAR` | No | Source payload serialized as JSON for audit. |
+
+## Relationships
+
+`canonical_key` is the product-level join to [`products`](products.qmd).
+
+Return to the [table dictionary](index.qmd) or review the [technical data model](../technical-model.qmd).

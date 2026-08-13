@@ -1,0 +1,59 @@
+---
+title: "National marketing authorization"
+description: "Country-level registers of pharmaceutical products and presentations for Kenya, South Africa, and Senegal."
+date: last-modified
+---
+
+<span class="status-current">Three country captures</span>
+
+## What these sources are
+
+National marketing-authorization databases record products or presentations handled by a country's regulatory authority. A record can include a brand, ingredient, strength, dosage form, authorization holder, registration number, status, and dates.
+
+Several records can refer to the same underlying pharmaceutical because authorities regulate specific products and presentations rather than one abstract ingredient identity.
+
+## Why they matter to ALIGN
+
+Authorization evidence helps distinguish a policy priority from a product that an authority has recorded for its jurisdiction. Connecting country records to a shared pharmaceutical identity supports cross-country research while preserving the authority's original product details.
+
+## Current captured scope
+
+| Country | Authority and database | Current ALIGN capture | What one row represents |
+|---|---|---|---|
+| Kenya | Pharmacy and Poisons Board public registered-products database | 2,528 source rows captured March 2026 | A registered-product entry in the public interface |
+| South Africa | SAHPRA registered health-products database | 20,838 pharmaceutical rows captured March 2026 | An application or licence record with product details |
+| Senegal | ARP list of marketing authorizations | 7,458 source rows captured March 2026 | An authorization entry with product and presentation information |
+
+![Captured row volumes differ because each authority publishes a different register and level of detail.](../assets/figures/sources/national-authorization-records.svg){#fig-national-authorization-records fig-alt="Horizontal bars show captured source-row counts for SAHPRA, Senegal ARP, and Kenya PPB; the rows are not directly comparable." width="100%"}
+
+The counts are not measures of regulatory performance, market size, unique pharmaceuticals, or current availability.
+
+## What ALIGN captures
+
+### Kenya — Pharmacy and Poisons Board
+
+From the [public registered-products database](https://products.pharmacyboardkenya.org/ppb_admin/pages/public_view_retention_products.php), ALIGN retains the registration number, trade name, active ingredient, dosage form, authorization holder, registration date, and expiry date. The [PPB website](https://web.pharmacyboardkenya.org/) is the fallback authority page.
+
+### South Africa — SAHPRA
+
+From the [registered health-products database](https://medapps.sahpra.org.za:6006/), ALIGN retains the application or licence number, product name, ingredient, applicant, status, dates, therapeutic area, and detail URL. The registry uses an interactive service on a nonstandard port; the [SAHPRA website](https://www.sahpra.org.za/) is the stable fallback.
+
+### Senegal — Agence sénégalaise de Réglementation pharmaceutique
+
+From the [Liste des autorisations de mise sur le marché](https://arp.sn/liste-des-amms/), ALIGN retains the authorization number, pharmaceutical and ingredient names, dosage, presentation, form, route, laboratory, therapeutic class, and available document links. The [ARP website](https://arp.sn/) is the fallback when the list interface is unavailable.
+
+## What this evidence does not mean
+
+- A captured record may have a status or date that requires current verification.
+
+- Authorization in one country does not imply authorization elsewhere.
+
+- Several presentations do not represent several distinct underlying pharmaceuticals.
+
+- Different country counts should not be compared without accounting for database scope and structure.
+
+::: {.page-paths}
+**Related:** [How authorization records are connected](../integration/index.qmd#national-marketing-authorization) · [Essential Medicines Lists](essential-medicines-lists.qmd)
+
+<span class="technical-label">Technical detail</span> [National authorization decision rules](../methods/source-rules.qmd#national-marketing-authorization) · [`market_authorization` table](../data-model/tables/market_authorization.qmd)
+:::

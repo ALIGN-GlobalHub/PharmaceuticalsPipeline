@@ -1,0 +1,40 @@
+---
+title: "products"
+description: "Schema and data dictionary for the products table."
+toc: true
+---
+
+The central product identity used by every evidence table.
+
+## Why this table exists
+
+Provides the shared pharmaceutical identity used to connect all evidence domains.
+
+**One row means:** canonical product.
+
+**Example question:** What is the preferred ALIGN identity for this pharmaceutical?
+
+::: {.callout-warning title="Interpretation warning"}
+One row is an ALIGN identity, not a brand, authorization, package, or claim of availability.
+:::
+
+- **Domain:** Identity
+- **Related concept or source:** [Read the explanatory page](../technical-model.qmd)
+- **Related method:** [Read the technical method](../../methods/names-identifiers.qmd)
+
+## Columns
+
+| Column | Type | Primary key | Meaning |
+|---|---|:---:|---|
+| `canonical_key` | `VARCHAR` | Yes | Primary key. |
+| `product_name` | `VARCHAR` | No | Preferred display name for the ALIGN pharmaceutical identity. |
+| `drugbank_type` | `VARCHAR` | No | DrugBank pharmaceutical-type category retained from the licensed source. |
+| `drug_type` | `VARCHAR` | No | Pharmaceutical type retained from the identity baseline. |
+| `source_derived_best_name` | `VARCHAR` | No | Best supported display name derived from connected source evidence. |
+| `raw_summary_fields` | `VARCHAR` | No | Source value retained without relational flattening. |
+
+## Relationships
+
+This table anchors product-level relationships through `canonical_key`.
+
+Return to the [table dictionary](index.qmd) or review the [technical data model](../technical-model.qmd).

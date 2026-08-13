@@ -1,0 +1,39 @@
+---
+title: "product_identifiers"
+description: "Schema and data dictionary for the product_identifiers table."
+toc: true
+---
+
+External identifiers with their source provenance.
+
+## Why this table exists
+
+Stores external identifiers separately so their vocabulary and source remain visible.
+
+**One row means:** product–identifier assertion.
+
+**Example question:** Which identifiers can be used to find this pharmaceutical in other systems?
+
+::: {.callout-warning title="Interpretation warning"}
+Identifier systems have different scopes; shared or related codes do not always prove pharmaceutical equivalence.
+:::
+
+- **Domain:** Identity
+- **Related concept or source:** [Read the explanatory page](../technical-model.qmd)
+- **Related method:** [Read the technical method](../../methods/names-identifiers.qmd)
+
+## Columns
+
+| Column | Type | Primary key | Meaning |
+|---|---|:---:|---|
+| `id` | `VARCHAR` | Yes | Primary key. |
+| `canonical_key` | `VARCHAR` | No | Foreign key to `products.canonical_key` unless this is the products table. |
+| `type` | `VARCHAR` | No | Identifier, name, record, or measurement type within this table's domain. |
+| `value` | `VARCHAR` | No | Reported outcome or analysis value; interpret with unit and context fields. |
+| `source` | `VARCHAR` | No | Database, list, authority, or process that supplied the value. |
+
+## Relationships
+
+`canonical_key` is the product-level join to [`products`](products.qmd).
+
+Return to the [table dictionary](index.qmd) or review the [technical data model](../technical-model.qmd).
