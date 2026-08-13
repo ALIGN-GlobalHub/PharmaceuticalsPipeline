@@ -1,0 +1,63 @@
+---
+title: "clinical_trial_results"
+description: "Schema and data dictionary for the clinical_trial_results table."
+toc: true
+---
+
+Outcome measurements and statistical-analysis fields.
+
+## Why this table exists
+
+Stores reported outcome values and statistical-analysis fields from selected studies.
+
+**One row means:** reported result value.
+
+**Example question:** What value, unit, time frame, and analysis context were reported for an outcome?
+
+::: {.callout-warning title="Interpretation warning"}
+Individual values must be interpreted with their outcome, arm, unit, time frame, analysis population, and study design.
+:::
+
+- **Domain:** Clinical evidence
+- **Related concept or source:** [Read the explanatory page](../../sources/clinical-trials.qmd)
+- **Related method:** [Read the technical method](../../methods/source-rules.qmd#clinicaltrials.gov)
+
+## Columns
+
+| Column | Type | Primary key | Meaning |
+|---|---|:---:|---|
+| `id` | `VARCHAR` | Yes | Primary key. |
+| `nct_id` | `VARCHAR` | No | ClinicalTrials.gov study identifier. |
+| `outcome_name` | `VARCHAR` | No | Name of the reported study outcome. |
+| `outcome_type` | `VARCHAR` | No | Role of the outcome, such as primary, secondary, or other. |
+| `outcome_description` | `VARCHAR` | No | Source description of what the outcome measures. |
+| `measure` | `VARCHAR` | No | Reported measure or analysis label associated with the value. |
+| `unit` | `VARCHAR` | No | Unit attached to the reported outcome value. |
+| `time_frame` | `VARCHAR` | No | Time period over which the outcome was assessed. |
+| `dispersion_type` | `VARCHAR` | No | Source or pipeline category for the concept named by the column. |
+| `group_id` | `VARCHAR` | No | Identifier for the study arm or participant group associated with the result. |
+| `arm_name_canonical` | `VARCHAR` | No | Source or pipeline value for arm name canonical; interpret within this table's row definition. |
+| `arm_name_reported` | `VARCHAR` | No | Source or pipeline value for arm name reported; interpret within this table's row definition. |
+| `arm_type` | `VARCHAR` | No | Source or pipeline category for the concept named by the column. |
+| `class_title` | `VARCHAR` | No | Source or pipeline value for class title; interpret within this table's row definition. |
+| `category_title` | `VARCHAR` | No | Source or pipeline value for category title; interpret within this table's row definition. |
+| `value` | `DOUBLE` | No | Reported outcome or analysis value; interpret with unit and context fields. |
+| `spread` | `DOUBLE` | No | Source or pipeline value for spread; interpret within this table's row definition. |
+| `lower_limit` | `DOUBLE` | No | Source or pipeline value for lower limit; interpret within this table's row definition. |
+| `upper_limit` | `DOUBLE` | No | Source or pipeline value for upper limit; interpret within this table's row definition. |
+| `has_ci` | `BOOLEAN` | No | True/false indicator for has ci. |
+| `has_dispersion` | `BOOLEAN` | No | True/false indicator for has dispersion. |
+| `has_statistical_analysis` | `BOOLEAN` | No | True/false indicator for has statistical analysis. |
+| `ci_expected_but_missing` | `BOOLEAN` | No | Source or pipeline value for ci expected but missing; interpret within this table's row definition. |
+| `p_value` | `VARCHAR` | No | Reported probability value from the statistical analysis when available. |
+| `statistical_method` | `VARCHAR` | No | Statistical method reported for the analysis. |
+| `ci_lower` | `VARCHAR` | No | Reported lower confidence-interval bound. |
+| `ci_upper` | `VARCHAR` | No | Reported upper confidence-interval bound. |
+| `ci_pct` | `VARCHAR` | No | Confidence level percentage attached to the interval. |
+| `statistical_analysis_description` | `VARCHAR` | No | Source description of the statistical analysis. |
+
+## Relationships
+
+Relationships are expressed through the identifiers shown in the column dictionary.
+
+Return to the [table dictionary](index.qmd) or review the [technical data model](../technical-model.qmd).

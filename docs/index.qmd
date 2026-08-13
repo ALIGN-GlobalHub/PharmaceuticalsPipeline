@@ -1,50 +1,122 @@
 ---
-title: "ALIGN Drug Pipeline Documentation"
-subtitle: "Technical documentation for the health-product integration pipeline"
-description: "How ALIGN ingests, resolves, enriches, and publishes health-product evidence."
+title: "ALIGN Pharmaceutical Pipeline"
+subtitle: "Connecting evidence about pharmaceutical identity, priority, authorization, quality, and development"
+description: "A plain-language guide to what ALIGN connects, why it matters, and how to explore the evidence."
 page-layout: full
 ---
 
-The ALIGN Drug Pipeline builds a canonical health-product registry by combining product identity, essential-medicines policy, national regulatory authorization, WHO prequalification, clinical evidence, innovation-pipeline membership, and FDA enrichment.
+::: {.hero-panel}
+Pharmaceutical evidence is scattered across databases that were built for different purposes. The same pharmaceutical may appear under an ingredient name in one source, a brand name in another, and a research code in a third.
 
-::: {.callout-note}
-This site contains stable technical documentation. Exploratory analyses and source-extraction notebooks remain in `reports/` until they are portable and reproducible in an automated documentation build.
+**ALIGN connects those records into a traceable pharmaceutical profile.** It shows what each source says without treating policy priority, marketing authorization, WHO prequalification, clinical research, or product development as if they meant the same thing.
 :::
 
-## Documentation map
+## What ALIGN helps people understand
+
+For a pharmaceutical tracked by ALIGN, readers can bring together evidence about six different questions:
+
+::: {.grid}
+
+::: {.g-col-12 .g-col-md-4}
+::: {.evidence-card}
+### What is it?
+
+Names and identifiers help recognize the same pharmaceutical across sources.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.evidence-card}
+### Is it a policy priority?
+
+Global and national Essential Medicines Lists show whether it is recommended as a priority in a particular policy context.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.evidence-card}
+### Where is it authorized?
+
+National and reference-authority records describe permission to market particular products and presentations.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.evidence-card}
+### Is there a WHO quality signal?
+
+WHO prequalification records show products or ingredients assessed through an international quality-assurance process.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.evidence-card}
+### How is it being studied?
+
+Selected clinical-study records add evidence about development phase, conditions, populations, and reported results.
+:::
+:::
+
+::: {.g-col-12 .g-col-md-4}
+::: {.evidence-card}
+### Where is it in development?
+
+Collaboration with Impact Global Health adds product-development context for overlapping pharmaceutical candidates.
+:::
+:::
+
+:::
+
+## Why connecting the evidence matters
+
+No single source can describe the whole path from a pharmaceutical idea to policy relevance and use. A product can be in clinical research without being authorized. It can be authorized without appearing on an Essential Medicines List. WHO prequalification is an international quality signal, not permission to market in every country.
+
+ALIGN keeps these distinctions visible while making it possible to examine the evidence together. This supports horizon scanning: the structured, repeated observation of emerging and established pharmaceuticals so that changes, gaps, and promising candidates can be noticed earlier.
+
+::: {.callout-important title="Interpret the evidence carefully"}
+ALIGN is an evidence-integration resource, not a regulatory decision, clinical recommendation, or statement of current availability. Absence from ALIGN does not prove that a pharmaceutical or record does not exist elsewhere. See [scope and limitations](scope.qmd).
+:::
+
+## Choose your path
 
 ::: {.grid}
 
 ::: {.g-col-12 .g-col-md-6}
-### [Pipeline](pipeline/index.qmd)
+::: {.reader-card}
+### [How ALIGN works](pipeline/index.qmd)
 
-Understand the processing sequence, resolution logic, stage outputs, and the figures proposed for documenting each master-record version.
+Start with the problem, follow an illustrative record through the pipeline, and learn what the resulting evidence means.
+:::
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-### [Data sources](sources/index.qmd)
+::: {.reader-card}
+### [Where the evidence comes from](sources/index.qmd)
 
-Review source provenance, capture methods, metadata, and the role of each upstream dataset.
+Understand each database or partner resource, the question it answers, current coverage, and important limitations.
+:::
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-### [Integration and matching](integration/index.qmd)
+::: {.reader-card}
+### [How ALIGN connects records](integration/index.qmd)
 
-See how source records are resolved against canonical products and how match provenance is retained.
+See how different names and identifiers are compared, why uncertain cases remain visible, and what is preserved from every source.
+:::
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-### [Data model](data-model/index.qmd)
+::: {.reader-card}
+### [Explore and use the data](data-model/index.qmd)
 
-Learn how nested master records become relational tables and dashboard-facing analytical views.
+Learn what the published data contains, which questions it can answer, and how to request API access.
+:::
 :::
 
 :::
 
-## Repository conventions
+## Current publication status
 
-- `docs/` contains reviewed documentation source.
-- `reports/` contains executable analyses, extraction notebooks, and works in progress.
-- `scripts/` contains ingestion, integration, and enrichment code.
-- `data_model/` contains schema definitions, relational transforms, and analytical views.
-- `data/` contains local pipeline inputs and outputs and is not treated as documentation source.
+The current consolidated publication is a developing research dataset. Source captures are much larger than the reviewed records presently published in the consolidated model, and integration coverage differs by source. Every source page states the relevant edition or snapshot and explains what its counts represent.
+
+Technical readers can go directly to [methods and technical reference](methods/index.qmd), the [technical data model](data-model/technical-model.qmd), or the [table dictionary](data-model/tables/index.qmd).

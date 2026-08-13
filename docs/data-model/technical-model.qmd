@@ -1,0 +1,67 @@
+---
+title: "Technical data model"
+description: "Keys, relationships, and join guidance for the consolidated ALIGN relational model."
+---
+
+<span class="technical-label">Technical reference</span>
+
+The consolidated model separates pharmaceutical identity from repeated evidence. The technical benefit is that each evidence table can keep its natural row definition while joining back to one pharmaceutical key.
+
+## Relationship map
+
+```{mermaid}
+%%| label: fig-technical-model
+%%| fig-cap: "The products table anchors identity, policy, authorization, qualification, cross-initiative, and clinical tables."
+erDiagram
+    products ||--o{ product_identifiers : has
+    products ||--o{ product_synonyms : has
+    products ||--o{ product_membership : records
+    products ||--o{ essential_medicines : listed_on
+    products ||--o{ market_authorization : authorized_as
+    products ||--o{ product_qualification : qualified_as
+    products ||--o{ fda_applications : supported_by
+    products ||--o{ igh_membership : tracked_in
+    products ||--o{ clinical_trial_product_links : linked_to
+    clinical_trials ||--o{ clinical_trial_product_links : links
+    clinical_trials ||--o{ clinical_trial_terms : describes
+    clinical_trials ||--o{ clinical_trial_results : reports
+    clinical_trials ||--|| clinical_trial_raw : preserves
+```
+
+## Core keys
+
+`products.canonical_key` is the pharmaceutical-level join. It should not be reconstructed from names because names can change, repeat, or represent different levels of specificity.
+
+Clinical studies use `nct_id`. The `clinical_trial_product_links` bridge connects studies to pharmaceuticals and records why the relationship was retained. Other evidence tables carry `canonical_key` and their own row identifier.
+
+## Join guidance
+
+- Start from the table whose row definition matches the question.
+
+- Join repeated evidence to `products` by `canonical_key`.
+
+- Do not join several one-to-many tables and count rows without handling multiplication.
+
+- Preserve source, scope, status, date, and match fields when reporting evidence.
+
+- Use publication views only when their documented grouping matches the analysis.
+
+## Data domains
+
+- **Identity:** pharmaceuticals, resolution state, identifiers, names, DrugBank references, and RxNorm traceability.
+
+- **Policy:** Essential Medicines List membership and names discovered during resolution.
+
+- **Regulatory and quality assurance:** national marketing authorizations, FDA application evidence, and WHO prequalification.
+
+- **Cross-initiative evidence:** product-development records from Impact Global Health.
+
+- **Clinical evidence:** selected studies, pharmaceutical links, terms, structured results, and retained source responses.
+
+- **Cross-source provenance:** membership records that index where accepted evidence originated.
+
+## Reference pages
+
+The [table dictionary](tables/index.qmd) documents every public table. Each page states why the table exists, what one row means, important interpretation warnings, relationships, and column definitions generated from the active schema contracts.
+
+For behaviour before publication, see [one integration cycle](../pipeline/process.qmd), [names and identifiers](../methods/names-identifiers.qmd), and [validation and governance](../methods/validation-governance.qmd).

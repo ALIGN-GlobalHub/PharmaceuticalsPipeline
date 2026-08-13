@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1100" height="576" viewBox="0 0 1100 576">
+<title id="title">Reported phase among 38 ALIGN-selected studies</title>
+<desc id="desc">July 2026 consolidated export; this selected set is not representative of all ClinicalTrials.gov studies.</desc>
+<style>text{font-family:Inter,Helvetica Neue,Arial,sans-serif}</style>
+<text x="550.0" y="38" text-anchor="middle" font-size="25" font-weight="700" fill="#27343b">Reported phase among 38 ALIGN-selected studies</text>
+<text x="339" y="137" text-anchor="end" font-size="16" fill="#27343b">Phase 2</text>
+<line x1="355" y1="155" x2="990" y2="155" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="123" width="635.0" height="36" rx="3" fill="#477c95"/>
+<text x="1000.0" y="148" font-size="16" font-weight="700" fill="#27343b">22</text>
+<text x="339" y="205" text-anchor="end" font-size="16" fill="#27343b">Phase 3</text>
+<line x1="355" y1="223" x2="990" y2="223" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="191" width="288.6" height="36" rx="3" fill="#477c95"/>
+<text x="655.6" y="216" font-size="16" font-weight="700" fill="#27343b">10</text>
+<text x="339" y="273" text-anchor="end" font-size="16" fill="#27343b">Phase 1/Phase 2</text>
+<line x1="355" y1="291" x2="990" y2="291" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="259" width="115.5" height="36" rx="3" fill="#477c95"/>
+<text x="482.5" y="284" font-size="16" font-weight="700" fill="#27343b">4</text>
+<text x="339" y="341" text-anchor="end" font-size="16" fill="#27343b">Phase 2/Phase 3</text>
+<line x1="355" y1="359" x2="990" y2="359" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="327" width="28.9" height="36" rx="3" fill="#477c95"/>
+<text x="395.9" y="352" font-size="16" font-weight="700" fill="#27343b">1</text>
+<text x="339" y="409" text-anchor="end" font-size="16" fill="#27343b">Phase 4</text>
+<line x1="355" y1="427" x2="990" y2="427" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="395" width="28.9" height="36" rx="3" fill="#477c95"/>
+<text x="395.9" y="420" font-size="16" font-weight="700" fill="#27343b">1</text>
+<text x="355" y="538" font-size="14" fill="#52636d">July 2026 consolidated export; this selected set is not representative of all</text>
+<text x="355" y="556" font-size="14" fill="#52636d">ClinicalTrials.gov studies.</text>
+</svg>

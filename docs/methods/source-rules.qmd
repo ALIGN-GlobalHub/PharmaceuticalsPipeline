@@ -1,0 +1,50 @@
+---
+title: "Source-specific decision rules"
+description: "Technical matching and publication rules for each evidence source family."
+---
+
+<span class="technical-label">Technical method</span>
+
+All sources follow the same broad cycle, but they do not share one universal matching policy. The source's row definition and evidentiary role determine what can be accepted, proposed, or published.
+
+## Essential Medicines Lists
+
+Name and available ATC evidence are evaluated together. Agreement can support a connection; disagreement remains an explicit conflict. Terminology enrichment can expand unresolved expressions, but the published record retains list, scope, edition, original name, formulation context, match phase, and match method.
+
+Publication is one row per pharmaceutical–list membership. Membership does not create authorization evidence.
+
+## National marketing authorization
+
+Country schemas map into a shared authorization contract without collapsing presentations. Generic or ingredient names are preferred for identity when present; product and brand names provide supporting evidence. Registration number, country, authority, presentation, holder, status, dates, and detail URL remain source-specific.
+
+Publication is one row per national authorization record connected to a pharmaceutical.
+
+## Global marketing authorization
+
+The current FDA workflow evaluates application–product candidates. Exact agreement on approved comparison fields and supporting identifiers can qualify as high-confidence evidence. Partial, conflicting, or ambiguous candidates remain reviewable.
+
+Search results do not automatically enter the pharmaceutical profile. New authority integrations must define comparable rules independently rather than inherit FDA field assumptions.
+
+## WHO prequalification
+
+Active ingredients and finished products retain distinct product types. Direct name evidence is evaluated before terminology assistance. The accepted record keeps the WHO identifier, applicant, date, therapeutic area, dosage form, strength, product type, and detail URL.
+
+Other WHO product families remain outside the consolidated pharmaceutical table.
+
+## ClinicalTrials.gov
+
+The process starts from an existing pharmaceutical, selects a reproducible intervention term, retrieves candidate studies, and applies Phase II-or-later and condition-scope criteria. Complementary study roles can retain an early eligible study, an early condition-relevant study, and a recent condition-relevant study while deduplicating NCT identifiers.
+
+Clinical records normally enrich an existing pharmaceutical and do not create pharmaceutical identity. Study, link, term, result, and retained-response tables must reconcile.
+
+## Impact Global Health
+
+The collaboration extract is filtered to records relevant to the consolidated pharmaceutical scope. Candidate names are compared against ALIGN identity evidence while preserving Impact Global Health product type, development stage, disease, indication, developers, target, technology, and updates.
+
+Unresolved partner records remain reviewable and do not automatically create a pharmaceutical.
+
+## DrugBank baseline
+
+DrugBank supplies the starting names and identifier network under its licence. Categories can overlap and remain separate reference assertions. A DrugBank record is identity evidence, not marketing authorization or availability evidence.
+
+For the common search method, see [names, identifiers, and search](names-identifiers.qmd). For publication checks, see [validation and governance](validation-governance.qmd).

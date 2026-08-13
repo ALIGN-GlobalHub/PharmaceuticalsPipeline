@@ -1,14 +1,124 @@
 ---
-title: "Integration and matching"
-description: "How source records are linked to canonical ALIGN products."
+title: "How ALIGN connects records"
+description: "A plain-language explanation of how differently named source records are connected to the same pharmaceutical without hiding uncertainty."
+date: last-modified
 ---
 
-Integration pages document the matching hierarchy, enrichment strategies, new-record rules, and provenance fields used when a source is added to the master registry.
+Different sources often describe the same pharmaceutical in different ways. ALIGN connects records only when the available names, ingredients, or trusted identifiers support the same underlying pharmaceutical.
 
-## Current integration documentation
+## A worked matching story
 
-- [Essential medicines lists](essential-medicines-lists.qmd)
-- [National regulatory authorities](national-regulatory-authorities.qmd)
-- [ClinicalTrials.gov enrichment](clinical-trials.qmd)
+Imagine three records:
 
-Each integration should document its input contract, output master-record version, match methods, conflict handling, and audit fields.
+1. an Essential Medicines List names an active ingredient;
+
+2. a national register lists a branded tablet that contains that ingredient; and
+
+3. a clinical study uses a sponsor's intervention label.
+
+ALIGN does not combine those rows into one record. It asks whether each row can be linked to the same pharmaceutical identity, then keeps the list entry, authorization, and study as separate evidence.
+
+```{mermaid}
+%%| label: fig-plain-matching
+%%| fig-cap: "A source record is connected only when the evidence supports one pharmaceutical; uncertain cases remain visible for review."
+flowchart LR
+    A["Source record<br/>original name and context"] --> B["Compare known names,<br/>ingredients, and identifiers"]
+    B --> C{"One supported<br/>pharmaceutical?"}
+    C -- "Yes" --> D["Connect the record<br/>and keep its source evidence"]
+    C -- "Unclear" --> E["Needs human review"]
+    C -- "No" --> F["Keep unmatched for later"]
+```
+
+## What counts as useful evidence
+
+Names are the most visible evidence, but names alone can mislead. A spelling variation may be harmless, while a combination product, salt, formulation, or similarly named ingredient may be meaningfully different.
+
+ALIGN therefore considers several forms of evidence:
+
+- the original and normalized name;
+
+- ingredient or generic-name fields;
+
+- known alternative names;
+
+- trusted identifiers supplied by the source; and
+
+- the source's own context, such as product type, formulation, or record structure.
+
+Identifiers can strengthen a match, but they are not interchangeable and they do not all operate at the same level of detail. See [names, identifiers, and search](../methods/names-identifiers.qmd).
+
+## Three reader-visible outcomes
+
+| Outcome | Meaning | What happens next |
+|---|---|---|
+| Connected | The available evidence supports one existing pharmaceutical. | The source record is published with its original values and matching evidence. |
+| Needs review | Several interpretations are plausible or evidence conflicts. | The record remains outside accepted evidence until reviewed. |
+| Unmatched | The evidence does not support a current connection. | The source record can be searched again after the registry or method improves. |
+
+Some sources may propose a new pharmaceutical candidate when their identity evidence meets a documented rule. A nonmatch by itself is never proof that a new pharmaceutical exists.
+
+## How source types differ
+
+### Essential Medicines Lists
+
+These lists usually describe ingredients, combinations, or formulations at a policy level. ALIGN compares names and available ATC codes, then uses carefully controlled name and terminology expansion for unresolved records. Country, list, edition, care setting, and original wording remain attached.
+
+**Why it matters:** The connection supports comparison of policy priorities without turning list membership into authorization or availability.
+
+[Review the Essential Medicines List sources](../sources/essential-medicines-lists.qmd).
+
+### National marketing authorization
+
+Regulators often publish several brands, strengths, dosage forms, packs, and authorization holders for one pharmaceutical. ALIGN prefers generic or ingredient evidence when available and retains the full presentation as a separate authorization row.
+
+**Why it matters:** Users can connect country-level regulatory evidence to a pharmaceutical without losing the product-specific decision.
+
+[Review the national authorization sources](../sources/national-marketing-authorization.qmd).
+
+### Clinical trial enrichment
+
+ALIGN begins with an already identified pharmaceutical and chooses a reproducible intervention search term. Candidate studies are filtered to Phase II or later and to the current condition scope. The selected records retain their NCT identifiers, search terms, and study roles.
+
+**Why it matters:** Clinical evidence enriches a pharmaceutical profile, but it does not normally establish pharmaceutical identity or prove efficacy.
+
+[Review the ClinicalTrials.gov source](../sources/clinical-trials.qmd).
+
+### Global marketing authorization
+
+The current reference-authority source is FDA. Application searches can return several products and submissions, so ALIGN evaluates the candidate name, product field, ingredients, and identifiers before accepting a connection. Partial and ambiguous results remain reviewable.
+
+**Why it matters:** Reference-authority evidence adds regulatory detail without assuming that every search result is the intended pharmaceutical or that an FDA decision applies globally.
+
+[Review global marketing-authorization coverage](../sources/global-marketing-authorization.qmd).
+
+### WHO prequalification
+
+Active ingredients and finished pharmaceutical products operate at different levels. ALIGN retains the WHO identifier, applicant, date, therapeutic area, dosage form, and product type when connecting each record.
+
+**Why it matters:** Users can see an international quality-assurance signal without confusing an ingredient assessment, finished product, or national authorization.
+
+[Review WHO prequalification coverage](../sources/who-prequalification.qmd).
+
+### Impact Global Health
+
+The collaboration extract includes several health-product types. ALIGN connects the pharmaceutical subset to its registry and preserves Impact Global Health's product category, development stage, disease, indication, developers, and terminology.
+
+**Why it matters:** Development evidence remains owned and interpreted in its original initiative while becoming discoverable alongside ALIGN evidence.
+
+[Review the Impact Global Health collaboration](../sources/impact-global-health.qmd).
+
+## What ALIGN preserves
+
+For an accepted connection, the publication keeps the pharmaceutical key, source and scope, original value, match evidence, source-specific identifiers, dates, statuses, and detail URLs where available. This makes it possible to inspect both the connection and what the upstream source actually said.
+
+## Uncertainty and correction
+
+An accepted connection is an evidence decision made under the rules and data available at that time. It can be revisited when a source changes, new identifiers become available, or review finds an error. Validation combines structural checks with sampled evidence review; counts alone cannot show whether a match is correct.
+
+Suspected errors can be reported through the project's [issue tracker](https://github.com/souzajvp/ALIGN-drug-pipeline/issues/new).
+
+::: {.page-paths}
+**Continue:** [What the ALIGN data contains](../data-model/index.qmd) · [Scope and limitations](../scope.qmd)
+
+<span class="technical-label">Technical detail</span> [Source-specific decision rules](../methods/source-rules.qmd) · [Validation and governance](../methods/validation-governance.qmd) · [Detailed integration cycle](../pipeline/process.qmd)
+:::

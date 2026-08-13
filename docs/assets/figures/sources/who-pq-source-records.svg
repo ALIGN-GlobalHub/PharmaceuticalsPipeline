@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1100" height="644" viewBox="0 0 1100 644">
+<title id="title">WHO prequalification records by product family</title>
+<desc id="desc">March 2026 captures; only active ingredients and finished products enter the consolidated pharmaceutical model.</desc>
+<style>text{font-family:Inter,Helvetica Neue,Arial,sans-serif}</style>
+<text x="550.0" y="38" text-anchor="middle" font-size="25" font-weight="700" fill="#27343b">WHO prequalification records by product family</text>
+<text x="339" y="127" text-anchor="end" font-size="16" fill="#27343b">Finished pharmaceutical</text>
+<text x="339" y="147" text-anchor="end" font-size="16" fill="#27343b">products — included</text>
+<line x1="355" y1="155" x2="990" y2="155" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="123" width="635.0" height="36" rx="3" fill="#477c95"/>
+<text x="1000.0" y="148" font-size="16" font-weight="700" fill="#27343b">667</text>
+<text x="339" y="195" text-anchor="end" font-size="16" fill="#27343b">Immunization devices —</text>
+<text x="339" y="215" text-anchor="end" font-size="16" fill="#27343b">separate</text>
+<line x1="355" y1="223" x2="990" y2="223" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="191" width="455.1" height="36" rx="3" fill="#9bb8c7"/>
+<text x="822.1" y="216" font-size="16" font-weight="700" fill="#27343b">478</text>
+<text x="339" y="273" text-anchor="end" font-size="16" fill="#27343b">Vaccines — separate</text>
+<line x1="355" y1="291" x2="990" y2="291" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="259" width="270.4" height="36" rx="3" fill="#9bb8c7"/>
+<text x="637.4" y="284" font-size="16" font-weight="700" fill="#27343b">284</text>
+<text x="339" y="331" text-anchor="end" font-size="16" fill="#27343b">Active ingredients —</text>
+<text x="339" y="351" text-anchor="end" font-size="16" fill="#27343b">included</text>
+<line x1="355" y1="359" x2="990" y2="359" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="327" width="179.9" height="36" rx="3" fill="#477c95"/>
+<text x="546.9" y="352" font-size="16" font-weight="700" fill="#27343b">189</text>
+<text x="339" y="399" text-anchor="end" font-size="16" fill="#27343b">In-vitro diagnostics —</text>
+<text x="339" y="419" text-anchor="end" font-size="16" fill="#27343b">separate</text>
+<line x1="355" y1="427" x2="990" y2="427" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="395" width="115.2" height="36" rx="3" fill="#9bb8c7"/>
+<text x="482.2" y="420" font-size="16" font-weight="700" fill="#27343b">121</text>
+<text x="339" y="467" text-anchor="end" font-size="16" fill="#27343b">Vector-control products —</text>
+<text x="339" y="487" text-anchor="end" font-size="16" fill="#27343b">separate</text>
+<line x1="355" y1="495" x2="990" y2="495" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="463" width="94.3" height="36" rx="3" fill="#9bb8c7"/>
+<text x="461.3" y="488" font-size="16" font-weight="700" fill="#27343b">99</text>
+<rect x="355" y="548" width="16" height="16" rx="2" fill="#477c95"/>
+<text x="379" y="561" font-size="14" fill="#52636d">Included in the consolidated pharmaceutical model</text>
+<text x="355" y="606" font-size="14" fill="#52636d">March 2026 captures; only active ingredients and finished products enter the consolidated</text>
+<text x="355" y="624" font-size="14" fill="#52636d">pharmaceutical model.</text>
+</svg>

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1100" height="355" viewBox="0 0 1100 355">
+<title id="title">Current reference-authority coverage</title>
+<desc id="desc">FDA is the only currently integrated reference-authority source. Additional WHO-Listed Authorities are planned.</desc>
+<style>text{font-family:Inter,Helvetica Neue,Arial,sans-serif}</style>
+<text x="550" y="42" text-anchor="middle" font-size="26" font-weight="700" fill="#27343b">Current reference-authority coverage</text>
+<rect x="80" y="90" width="440" height="190" rx="12" fill="#173f5f"/>
+<text x="300" y="132" text-anchor="middle" font-size="16" font-weight="700" fill="#dff1e8">CURRENT</text>
+<text x="300" y="180" text-anchor="middle" font-size="30" font-weight="700" fill="#ffffff">U.S. FDA</text>
+<text x="300" y="214" text-anchor="middle" font-size="17" fill="#ffffff">29,265 Drugs@FDA application records</text>
+<text x="300" y="244" text-anchor="middle" font-size="15" fill="#d8e1e6">openFDA snapshot updated 12 August 2026</text>
+<rect x="580" y="90" width="440" height="190" rx="12" fill="#eef4f6" stroke="#d8e1e6"/>
+<text x="800" y="132" text-anchor="middle" font-size="16" font-weight="700" fill="#6c5521">PLANNED</text>
+<text x="800" y="180" text-anchor="middle" font-size="25" font-weight="700" fill="#173f5f">Additional authorities</text>
+<text x="800" y="214" text-anchor="middle" font-size="17" fill="#27343b">Prioritized through WHO-Listed</text>
+<text x="800" y="241" text-anchor="middle" font-size="17" fill="#27343b">Authority scope and data access</text>
+<text x="80" y="325" font-size="14" fill="#52636d">Application records are not unique pharmaceutical counts; global describes the intended framework, not current coverage.</text>
+</svg>

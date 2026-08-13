@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">ALIGN Pharmaceutical Pipeline</title>
+  <rect width="64" height="64" rx="12" fill="#173f5f"/>
+  <path d="M16 48 28 16h8l12 32h-8l-2.5-7H26.5L24 48Zm13-14h6l-3-9Z" fill="#fff"/>
+  <circle cx="49" cy="15" r="6" fill="#55a6a6"/>
+</svg>

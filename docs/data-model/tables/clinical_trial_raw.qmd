@@ -1,0 +1,39 @@
+---
+title: "clinical_trial_raw"
+description: "Schema and data dictionary for the clinical_trial_raw table."
+toc: true
+---
+
+The source API response retained for audit and reprocessing.
+
+## Why this table exists
+
+Preserves the source API response used to build a selected study record.
+
+**One row means:** clinical study.
+
+**Example question:** Which source payload and API context support this study's published fields?
+
+::: {.callout-warning title="Interpretation warning"}
+This is audit and reprocessing material and is not the recommended starting point for ordinary analysis.
+:::
+
+- **Domain:** Clinical evidence
+- **Related concept or source:** [Read the explanatory page](../../sources/clinical-trials.qmd)
+- **Related method:** [Read the technical method](../../methods/validation-governance.qmd)
+
+## Columns
+
+| Column | Type | Primary key | Meaning |
+|---|---|:---:|---|
+| `nct_id` | `VARCHAR` | Yes | Primary key. |
+| `raw_study_json` | `VARCHAR` | No | Source value retained without relational flattening. |
+| `api_source` | `VARCHAR` | No | API or service from which the response was retrieved. |
+| `api_version` | `VARCHAR` | No | Reported version of the source API used for retrieval. |
+| `extraction_date` | `VARCHAR` | No | Normalized date or timestamp. |
+
+## Relationships
+
+Relationships are expressed through the identifiers shown in the column dictionary.
+
+Return to the [table dictionary](index.qmd) or review the [technical data model](../technical-model.qmd).

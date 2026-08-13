@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc" width="1100" height="780" viewBox="0 0 1100 780">
+<title id="title">Development stages across 2,264 collaboration records</title>
+<desc id="desc">June 2026 extract; all product types are shown, not only pharmaceuticals connected to ALIGN.</desc>
+<style>text{font-family:Inter,Helvetica Neue,Arial,sans-serif}</style>
+<text x="550.0" y="38" text-anchor="middle" font-size="25" font-weight="700" fill="#27343b">Development stages across 2,264 collaboration records</text>
+<text x="339" y="137" text-anchor="end" font-size="16" fill="#27343b">Discovery &amp; Preclinical</text>
+<line x1="355" y1="155" x2="990" y2="155" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="123" width="635.0" height="36" rx="3" fill="#477c95"/>
+<text x="1000.0" y="148" font-size="16" font-weight="700" fill="#27343b">911</text>
+<text x="339" y="205" text-anchor="end" font-size="16" fill="#27343b">Early development</text>
+<line x1="355" y1="223" x2="990" y2="223" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="191" width="276.0" height="36" rx="3" fill="#477c95"/>
+<text x="643.0" y="216" font-size="16" font-weight="700" fill="#27343b">396</text>
+<text x="339" y="273" text-anchor="end" font-size="16" fill="#27343b">Phase II</text>
+<line x1="355" y1="291" x2="990" y2="291" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="259" width="192.4" height="36" rx="3" fill="#477c95"/>
+<text x="559.4" y="284" font-size="16" font-weight="700" fill="#27343b">276</text>
+<text x="339" y="341" text-anchor="end" font-size="16" fill="#27343b">Phase I</text>
+<line x1="355" y1="359" x2="990" y2="359" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="327" width="166.6" height="36" rx="3" fill="#477c95"/>
+<text x="533.6" y="352" font-size="16" font-weight="700" fill="#27343b">239</text>
+<text x="339" y="409" text-anchor="end" font-size="16" fill="#27343b">Late development</text>
+<line x1="355" y1="427" x2="990" y2="427" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="395" width="163.8" height="36" rx="3" fill="#477c95"/>
+<text x="530.8" y="420" font-size="16" font-weight="700" fill="#27343b">235</text>
+<text x="339" y="477" text-anchor="end" font-size="16" fill="#27343b">Phase III</text>
+<line x1="355" y1="495" x2="990" y2="495" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="463" width="122.0" height="36" rx="3" fill="#477c95"/>
+<text x="489.0" y="488" font-size="16" font-weight="700" fill="#27343b">175</text>
+<text x="339" y="545" text-anchor="end" font-size="16" fill="#27343b">Human safety &amp; efficacy</text>
+<line x1="355" y1="563" x2="990" y2="563" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="531" width="11.8" height="36" rx="3" fill="#477c95"/>
+<text x="378.8" y="556" font-size="16" font-weight="700" fill="#27343b">17</text>
+<text x="339" y="603" text-anchor="end" font-size="16" fill="#27343b">PQ listing and regulatory</text>
+<text x="339" y="623" text-anchor="end" font-size="16" fill="#27343b">approval</text>
+<line x1="355" y1="631" x2="990" y2="631" stroke="#d8e1e6" stroke-width="1"/>
+<rect x="355" y="599" width="8.4" height="36" rx="3" fill="#477c95"/>
+<text x="375.4" y="624" font-size="16" font-weight="700" fill="#27343b">12</text>
+<text x="355" y="760" font-size="14" fill="#52636d">June 2026 extract; all product types are shown, not only pharmaceuticals connected to ALIGN.</text>
+</svg>

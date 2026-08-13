@@ -1,0 +1,70 @@
+---
+title: "Validation and governance"
+description: "Technical controls for reviewing uncertain connections, validating releases, and correcting published evidence."
+---
+
+<span class="technical-label">Technical method</span>
+
+Validation establishes that a publication is internally consistent and that representative evidence decisions follow their documented rules. It cannot prove that an upstream database is complete or error-free.
+
+## Required release checks
+
+Every source cycle should report:
+
+- source rows captured and mapped;
+
+- connected, new-candidate, review, and unmatched outcomes;
+
+- outcome and method distributions by source scope;
+
+- uniqueness at each table's intended row definition;
+
+- orphan and foreign-key checks;
+
+- required provenance completeness;
+
+- reconciliation between source, nested, base-table, and view counts; and
+
+- explained changes to the pharmaceutical count and coverage distributions.
+
+## Human review
+
+Human review is required when:
+
+- names and identifiers disagree;
+
+- several pharmaceuticals remain plausible;
+
+- a source is allowed to propose a new pharmaceutical;
+
+- an external terminology result materially changes the candidate;
+
+- a distribution shifts unexpectedly; or
+
+- a user reports a potentially incorrect connection.
+
+Review evidence should include the source record, candidate records, exact fields compared, identifiers, decision rationale, reviewer, and decision date.
+
+## Publication gate
+
+A source integration is publishable only when structural checks pass, required review items are resolved or explicitly held out, and the release report explains material changes. A failed cycle does not overwrite the prior accepted state.
+
+## Corrections and versioning
+
+Corrections should produce a new traceable publication rather than silently alter the history of a decision. The correction record should identify:
+
+- the affected source and pharmaceutical keys;
+
+- prior and corrected outcomes;
+
+- the evidence or source change that motivated correction;
+
+- reviewer and date; and
+
+- downstream tables or views refreshed.
+
+## Public interpretation
+
+An accepted link means that the connection met ALIGN's evidence rule for the source and publication version. It is not a regulatory, clinical, or procurement recommendation.
+
+The public [scope and limitations](../scope.qmd) page should remain aligned with release evidence, especially when coverage, review policy, or source status changes.

@@ -1,0 +1,70 @@
+---
+title: "Global marketing authorization sources"
+description: "Reference-authority evidence, currently limited to U.S. FDA application and product records."
+date: last-modified
+---
+
+<span class="status-current">Current: FDA only</span> <span class="status-planned">Additional authorities planned</span>
+
+## What these sources are
+
+Regulatory authorities publish decisions for their own jurisdictions. Some authorities also serve as important international reference points because other regulators, procurement programmes, and researchers may rely on or compare their work.
+
+ALIGN currently includes the U.S. Food and Drug Administration as its first reference-authority source. It uses the [WHO-Listed Authority framework](https://www.who.int/initiatives/who-listed-authority-reg-authorities) to inform future expansion.
+
+**Global** describes the intended multi-authority framework, not the present geographic coverage. The current consolidated source is FDA only.
+
+## Why it matters to ALIGN
+
+Reference-authority records add detailed evidence about applications, products, sponsors, ingredients, formulations, status, and approval history. Connecting several authorities in the future could support comparisons across jurisdictions without treating their legal decisions as interchangeable.
+
+WHO-Listed Authority status applies to an evaluated scope. It should not be read as a blanket statement about every product stream, function, or decision of an authority.
+
+## Current captured scope
+
+| Authority | Database | Current status | What one record represents |
+|---|---|---|---|
+| U.S. FDA | Drugs@FDA through openFDA | Integrated source snapshot updated 12 August 2026 | An FDA application containing one or more product records |
+| Other WHO-Listed Authorities | To be assessed individually | Planned | Scope will depend on each authority's accessible registration data |
+
+![The current global authorization framework contains FDA application records; other authorities remain planned.](../assets/figures/sources/global-authorization-fda.svg){#fig-global-authorization-fda fig-alt="A coverage panel states that FDA is the only currently integrated reference-authority source and that additional WHO-Listed Authorities are planned." width="100%"}
+
+Application counts are not counts of unique pharmaceuticals. One application can contain several product records and submissions.
+
+## What ALIGN captures from FDA
+
+ALIGN uses [Drugs@FDA](https://www.accessdata.fda.gov/scripts/cder/daf/) and the [openFDA Drugs@FDA API](https://open.fda.gov/apis/drug/drugsfda/). It retains, where available:
+
+- application type and number;
+
+- sponsor and manufacturer fields;
+
+- product number, brand and generic names, and active ingredients;
+
+- strength, dosage form, route, and marketing status;
+
+- reference-product and therapeutic-equivalence fields;
+
+- approval and submission dates; and
+
+- linked identifiers supplied through openFDA.
+
+## Planned expansion
+
+The current [WHO list of WHO-Listed Authorities](https://www.who.int/publications/m/item/list-of-who-listed-authorities-wlas) provides a starting framework for prioritization. Each added authority will need its own source assessment, capture method, scope statement, terminology map, and matching validation.
+
+## What this evidence does not mean
+
+- An FDA record is evidence about the United States, not automatic authorization elsewhere.
+
+- A search result is a candidate connection until it passes ALIGN's evidence rules.
+
+- Application volume is not the number of unique pharmaceuticals or currently marketed products.
+
+- Planned sources are not yet part of the published evidence.
+
+::: {.page-paths}
+**Related:** [How reference-authority evidence is connected](../integration/index.qmd#global-marketing-authorization) · [National marketing authorization](national-marketing-authorization.qmd)
+
+<span class="technical-label">Technical detail</span> [Reference-authority decision rules](../methods/source-rules.qmd#global-marketing-authorization) · [`fda_applications` table](../data-model/tables/fda_applications.qmd)
+:::

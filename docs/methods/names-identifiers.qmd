@@ -1,0 +1,86 @@
+---
+title: "Names, identifiers, and search"
+description: "Technical method for locating pharmaceutical candidates across names, lexical variants, and biomedical identifiers."
+---
+
+<span class="technical-label">Technical method</span>
+
+Pharmaceutical search operates over evidence accumulated in the accepted registry. Its purpose is candidate generation and supported resolution, not maximum string similarity.
+
+## Search evidence
+
+The searchable index can include:
+
+- canonical pharmaceutical names;
+
+- source names and reviewed variants with provenance;
+
+- DrugBank accessions and other source identifiers;
+
+- ATC codes;
+
+- RxNorm concept identifiers; and
+
+- other identifiers permitted by the active source contract.
+
+Each item retains its source. A locally normalized name must not be presented as an authoritative preferred name.
+
+## Name normalization
+
+Normalization reduces superficial variation such as case, punctuation, spacing, and selected presentation wording while retaining the original string. Combination structure, ingredient identity, and clinically meaningful qualifiers require guarded handling.
+
+A normalized equality can generate a candidate. It is accepted only when the source policy and available evidence support one pharmaceutical.
+
+## Identifier semantics
+
+Identifiers are not synonyms. They are keys issued by systems with different scopes:
+
+- ATC classifies medicines through therapeutic and chemical groupings;
+
+- RxCUI identifies an RxNorm clinical-drug concept;
+
+- UMLS connects concepts across multiple biomedical vocabularies;
+
+- UNII identifies registered substances; and
+
+- NDC identifies U.S. marketed products and packages.
+
+Two records can share a broad classification without being identical. A formulation-level identifier may also be more specific than an ingredient-level pharmaceutical.
+
+## Direct resolution
+
+Source-specific fields are evaluated in a documented order. Direct equality on a trusted generic name or appropriate identifier is generally stronger than a brand-only or partial string match.
+
+When several evidence channels agree, the decision records which fields supported the connection. When name and identifier evidence conflict, the record is routed to review.
+
+## Terminology-assisted search
+
+An unresolved expression can be queried through approved terminology services such as RxNorm or UMLS. Returned concepts and names expand the candidate set. They do not independently prove equivalence.
+
+The publication should record:
+
+- original source value;
+
+- normalized or generated search value;
+
+- terminology service and version where available;
+
+- returned identifier or concept;
+
+- candidate pharmaceutical; and
+
+- final outcome and review status.
+
+## Ambiguity controls
+
+- Do not discard combination structure during ingredient-level search.
+
+- Do not merge salts, strengths, dosage forms, or presentations merely because their strings share tokens.
+
+- Do not let a broad ATC agreement override a specific identifier conflict.
+
+- Treat external-service failure as missing evidence, not a nonmatch.
+
+- Keep low-confidence lexical results reviewable rather than publishing them as accepted evidence.
+
+See [source-specific decision rules](source-rules.qmd) for how evidence strength changes by source and [validation and governance](validation-governance.qmd) for review requirements.

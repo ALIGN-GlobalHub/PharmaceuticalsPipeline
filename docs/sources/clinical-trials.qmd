@@ -1,0 +1,59 @@
+---
+title: "ClinicalTrials.gov"
+description: "A selected set of Phase II-or-later clinical studies connected to pharmaceuticals already under investigation."
+date: last-modified
+---
+
+<span class="status-current">Selected evidence set</span>
+
+## What this source is
+
+[ClinicalTrials.gov](https://clinicaltrials.gov/) is maintained by the U.S. National Library of Medicine. Sponsors and other responsible parties submit study records to it. It is a study registry and results database, not a pharmaceutical identity catalogue.
+
+## Why it matters to ALIGN
+
+Clinical study records add evidence about how a pharmaceutical is being investigated: for which conditions and populations, at what phase, with which study design, and with which posted outcomes when results are available.
+
+Intervention names are entered by the source submitter and can differ from the names used by regulators, policy lists, or pharmaceutical references. ALIGN therefore retains the exact search term and ClinicalTrials.gov identifier used for every selected connection.
+
+## Current captured scope
+
+The consolidated export dated July 2026 contains **38 selected studies**. These are Phase II-or-later records retained for their role in the current ALIGN condition-focused evidence set. They are not a copy or statistical sample of all ClinicalTrials.gov studies.
+
+The selection process begins with pharmaceuticals already known to ALIGN, retrieves candidate studies, applies phase and condition criteria, and retains complementary study roles while avoiding duplicate NCT identifiers.
+
+![Most studies in the current 38-record ALIGN selection report Phase II or Phase III.](../assets/figures/sources/clinical-trial-phases.svg){#fig-clinical-trial-phases fig-alt="Horizontal bars show the reported phase distribution among 38 studies selected by ALIGN, not among all ClinicalTrials.gov studies." width="100%"}
+
+## What ALIGN captures
+
+Through the [ClinicalTrials.gov API v2](https://clinicaltrials.gov/data-api/api), ALIGN retains:
+
+- the NCT identifier and study title;
+
+- status, phase, enrolment, and study dates;
+
+- eligibility, age, sex, and healthy-volunteer fields;
+
+- conditions, interventions, keywords, and medical subject terms;
+
+- arms and intervention assignments;
+
+- outcome measurements and statistical analyses when posted; and
+
+- the search term, API version, retrieval date, and retained source response.
+
+## What this evidence does not mean
+
+- A study link is not proof that the pharmaceutical is effective, safe, or authorized.
+
+- Registration does not mean that results have been posted or that a study was completed.
+
+- The current 38-study set is selected for ALIGN purposes and is not exhaustive.
+
+- Source records can change after their initial posting.
+
+::: {.page-paths}
+**Related:** [How clinical studies are selected](../integration/index.qmd#clinical-trial-enrichment) · [Scope and limitations](../scope.qmd)
+
+<span class="technical-label">Technical detail</span> [Clinical-study decision rules](../methods/source-rules.qmd#clinicaltrials.gov) · [`clinical_trials` table](../data-model/tables/clinical_trials.qmd)
+:::
