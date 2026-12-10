@@ -1,0 +1,42 @@
+---
+title: "Two ways in"
+description: "The two ways a product enters an ALIGN pipeline: a broad ClinicalTrials.gov scan, or a nominated product list."
+---
+
+<span class="technical-label">Shared method</span>
+
+Before ALIGN can describe a product, it has to decide which products to look at. There are two ways a product gets in, and they answer different questions. ALIGN records which way each product came in (@tbl-two-ways-in).
+
+| | Broad scan of clinical trials | Nominated list |
+|---|---|---|
+| **Question** | What is being studied in Phase II+ trials for our conditions? | What did partners and experts tell us to track? |
+| **Starting point** | A registered clinical study | A product named by a funder, partner, or expert |
+| **Why it counts as a priority** | It is being tested in a relevant trial | Someone we trust asked us to track it |
+| **What it produces** | Names of the products being tested | Products, with the details the source supplied |
+| **Weak spot** | Broad search terms bring in noise, and trial sponsors name products in their own way | It is only as complete as the people doing the nominating |
+
+: The two ways a product enters ALIGN, compared {#tbl-two-ways-in}
+
+## The broad scan of clinical trials
+
+The scan searches ClinicalTrials.gov for a curated list of condition terms, keeps the studies that meet a fixed set of rules, and reads off the products each study is testing. The terms and rules are explained on the [clinical trial scan](clinical-trials-scan.qmd) page.
+
+A study found this way only *proposes* a product. ALIGN still has to check whether that name matches a product it already knows.
+
+The same condition terms and eligibility rules are used every time, so each search starts from one consistent picture of what is being studied.
+
+## The nominated list
+
+The nominated list brings together products that ALIGN's funders and partners asked it to track, and products found through ALIGN's own horizon scanning. Each entry names a product and keeps what the source said about it, such as other names, development phase, disease, and product type. The pharmaceutical pipeline considers every entry, and runs the full pharmaceutical identity checks on those that are pharmaceuticals.
+
+Nothing on the list is lost along the way. The pipeline keeps a fixed, dated copy of its selection, together with the rule that produced it and each entry's original position in the list. If the list changes, a new version is created rather than the old one being overwritten. This makes every result traceable to the exact list it came from.
+
+The rules that decide which entries are eligible are the same for every ALIGN pipeline. See [eligibility](eligibility.qmd).
+
+## Evidence never adds products
+
+Once the starting products are fixed, later sources can only add evidence *about* them. These sources include essential medicines lists, national registers, WHO programmes, the FDA, and trial registries. A national register full of other pharmaceuticals does not make those pharmaceuticals ALIGN priorities. If an entry can't be matched to a known identity, it stays on record as *unresolved* or *ambiguous*. It never silently disappears.
+
+::: {.page-paths}
+**Next:** [Clinical trial scan](clinical-trials-scan.qmd) · [How links are reviewed](adjudication.qmd)
+:::

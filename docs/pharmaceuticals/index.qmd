@@ -1,0 +1,69 @@
+---
+title: "Pharmaceuticals"
+description: "How the ALIGN pharmaceutical pipeline decides what counts as one pharmaceutical, and how the evidence is used."
+---
+
+::: {.pipeline-facts}
+| | |
+|---|---|
+| One product is | an active ingredient, or an exact combination |
+| Identity references | WHO INN, DrugBank, RxNorm |
+| Standard codes | DrugBank, UNII, ChEMBL, ATC, RxNorm |
+| Evidence sources | Essential medicines lists, national registers, WHO prequalification, US FDA, ClinicalTrials.gov |
+| Latest Hub release | 16 October 2026: 683 product–use combinations, 380 products |
+| Next release | In preparation |
+
+: The pharmaceutical pipeline at a glance {#tbl-pharma-facts}
+:::
+
+The pharmaceutical pipeline turns a long list of nominated pharmaceuticals into one traceable profile per pharmaceutical, with every piece of evidence linked to its source. Its main features are summarized in @tbl-pharma-facts.
+
+::: {.hero-panel}
+**Recent improvements.** Every pharmaceutical is now checked against the official WHO name of each of its ingredients, and different names for the same pharmaceutical are grouped together. Trial links now show whether the pharmaceutical is the one being tested, or only a comparison or background treatment. See [recent improvements](how-it-works.qmd#recent-improvements).
+:::
+
+## What counts as one pharmaceutical
+
+A pharmaceutical is identified by its **active ingredient**, or by the exact set of ingredients for a combination. This is the level at which the International Nonproprietary Name (INN) system works, and the level at which most policy lists are written.
+
+The details that distinguish real products are kept, but they don't split the identity (@fig-pharma-identity):
+
+::: {#fig-pharma-identity}
+```{=html}
+<div class="dg"><div class="dg-tree"><div class="dg-node"><div class="dg-box"><div class="dg-t">Misoprostol</div><div class="dg-x">one ALIGN identity</div></div><div class="dg-kids"><div class="dg-node"><div class="dg-box"><div class="dg-t">Brand X</div><div class="dg-x">200 mcg tablet</div></div></div><div class="dg-node"><div class="dg-box"><div class="dg-t">Brand Y</div><div class="dg-x">25 mcg vaginal insert</div></div></div><div class="dg-node"><div class="dg-box"><div class="dg-t">Generic</div><div class="dg-x">200 mcg tablet</div></div></div></div></div><div class="dg-node"><div class="dg-box"><div class="dg-t">Misoprostol + mifepristone</div><div class="dg-x">a separate identity</div></div><div class="dg-kids"><div class="dg-node"><div class="dg-box"><div class="dg-t">Combination pack</div></div></div></div></div></div></div>
+```
+
+**One pharmaceutical identity and the products beneath it.** Brands, strengths and dosage forms link to one ingredient-level identity, but remain separate records underneath it.
+:::
+
+*An illustrative example. A combination is always its own identity. It is never treated as an alias of one of its ingredients.*
+
+To recognize the same pharmaceutical under different names, the pipeline uses three trusted references: the WHO INN list, RxNorm (a US terminology of drug names), and DrugBank (a pharmacological reference database). A name is accepted as another name for a pharmaceutical only when these references agree on a single ingredient.
+
+Lists of nominated products sometimes name the same pharmaceutical more than once, for example "Pravastatin" and "Pravastatin - PE/E", where the suffix is a disease. ALIGN groups these into one pharmaceutical, and the diseases become its uses. Each grouping is checked by a person before it is accepted.
+
+## How each source is used
+
+@tbl-pharma-sources sets out what ALIGN learns from each source, and the limits of that evidence.
+
+| Source | What ALIGN learns from it | What it does *not* show |
+|---|---|---|
+| Essential medicines lists (WHO, Kenya, South Africa, Senegal) | Whether the pharmaceutical is a policy priority, in which list and edition | Availability or authorization |
+| National registers (Kenya, South Africa, Senegal) | Whether a product containing it is authorized, with the presentation, holder and dates | Current supply, or authorization elsewhere |
+| WHO prequalification | Whether WHO has assessed an ingredient or finished product for quality | Permission to market in every country |
+| US FDA | Whether a matching product has an FDA application, and its status | Current US marketing, unless the source says so |
+| ClinicalTrials.gov | How the pharmaceutical is being studied, for which conditions and at what phase | Efficacy or approval |
+
+: What each evidence source shows about a pharmaceutical, and what it does not {#tbl-pharma-sources}
+
+Each of these sources can add evidence about a pharmaceutical already on ALIGN's list, but none of them can add a new pharmaceutical. See [two ways in](../shared/entry-points.qmd).
+
+## In this section
+
+- [How it works](how-it-works.qmd): the pipeline step by step, with an example.
+- [Results](results.qmd): what the pipeline produces and how to read it.
+- [Pharmaceutical evidence explained](about.qmd): a reader's guide to the sources and what each one means.
+
+::: {.page-paths}
+**Shared methods:** [Eligibility](../shared/eligibility.qmd) · [How links are reviewed](../shared/adjudication.qmd)
+:::

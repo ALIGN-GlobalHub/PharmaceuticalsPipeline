@@ -8,7 +8,7 @@ date: last-modified
 
 ## What these sources are
 
-Essential Medicines Lists identify medicines considered priorities for a population or health system. They can specify formulations, indications, age groups, or levels of care.
+Essential Medicines Lists identify pharmaceuticals considered priorities for a population or health system. They can specify formulations, indications, age groups, or levels of care.
 
 An essential-medicine entry is a **policy signal**. It is not, by itself, evidence that the pharmaceutical is authorized, procured, in stock, prescribed, or used.
 
@@ -16,18 +16,24 @@ An essential-medicine entry is a **policy signal**. It is not, by itself, eviden
 
 The WHO Model List provides a global reference, while national lists adapt priorities to local disease burden, service delivery, resources, and policy. Connecting them lets readers examine where priorities overlap and where national context differs.
 
-ALIGN preserves the issuing body, geography, edition, original medicine expression, and formulation or care-setting context. It does not flatten the four resources into one universal list.
+ALIGN preserves the issuing body, geography, edition, original pharmaceutical expression, and formulation or care-setting context. It does not flatten the four resources into one universal list.
 
 ## Current captured scope
 
+@tbl-eml-scope lists the lists ALIGN captures, and what one source row represents in each.
+
 | Scope | Captured resource | What one source row represents |
 |---|---|---|
-| WHO | Model List of Essential Medicines, 23rd list (2023) | A medicine entry with list section, formulation, indication, and available ATC context |
-| Kenya | Kenya Essential Medicines List 2023 | A medicine/form/strength entry associated with a level of use and source table |
-| Senegal | Liste nationale des médicaments et produits essentiels, revision 2022 | A medicine, dosage, form, and recorded care-level indicators |
-| South Africa | 2025 captured set of standard-treatment and Essential Medicines List resources | A medicine/form/dose/route entry from one of several care-setting resources |
+| WHO | Model List of Essential Medicines, 23rd list (2023) | A pharmaceutical entry with list section, formulation, indication, and available ATC context |
+| Kenya | Kenya Essential Medicines List 2023 | A pharmaceutical/form/strength entry associated with a level of use and source table |
+| Senegal | Liste nationale des médicaments et produits essentiels, revision 2022 | A pharmaceutical, dosage, form, and recorded care-level indicators |
+| South Africa | 2025 captured set of standard-treatment and Essential Medicines List resources | A pharmaceutical/form/dose/route entry from one of several care-setting resources |
 
-![The four captures contain different numbers of source rows because their editions and row definitions differ.](../assets/figures/sources/eml-source-records.svg){#fig-eml-source-records fig-alt="Horizontal bars show source-row counts for South Africa, WHO, Kenya, and Senegal, with a warning that the rows are not deduplicated pharmaceuticals." width="100%"}
+: Essential medicines lists captured by ALIGN {#tbl-eml-scope}
+
+@fig-eml-source-records compares the size of each capture.
+
+![**Source rows in each essential medicines list.** The four captures contain different numbers of source rows because their editions and row definitions differ.](../assets/figures/sources/eml-source-records.svg){#fig-eml-source-records fig-alt="Horizontal bars show source-row counts for South Africa, WHO, Kenya, and Senegal, with a warning that the rows are not deduplicated pharmaceuticals." width="100%"}
 
 The figure counts source rows, not unique pharmaceuticals. It should not be used to rank the breadth of the lists.
 
@@ -39,7 +45,7 @@ ALIGN retains the pharmaceutical name, formulation or indication context, list s
 
 ### Kenya
 
-ALIGN retains the original medicine expression, dosage form, strength, level of use, source table, and 2023 edition context. The [Kenya Ministry of Health](https://www.health.go.ke/) remains the official publisher; the captured document should be treated as a versioned source even when ministry navigation changes.
+ALIGN retains the original pharmaceutical expression, dosage form, strength, level of use, source table, and 2023 edition context. The [Kenya Ministry of Health](https://www.health.go.ke/) remains the official publisher; the captured document should be treated as a versioned source even when ministry navigation changes.
 
 ### Senegal
 
@@ -47,7 +53,7 @@ ALIGN retains the French-language name, dosage, pharmaceutical form, care-level 
 
 ### South Africa
 
-ALIGN retains the relevant care-setting resource, medicine name, dosage form, dose, route, ATC code, and source context. The National Department of Health provides the current [Standard Treatment Guidelines and Essential Medicines List resources](https://www.health.gov.za/nhi-edp-stgs-eml/).
+ALIGN retains the relevant care-setting resource, pharmaceutical name, dosage form, dose, route, ATC code, and source context. The National Department of Health provides the current [Standard Treatment Guidelines and Essential Medicines List resources](https://www.health.gov.za/nhi-edp-stgs-eml/).
 
 ## What this evidence does not mean
 
@@ -62,5 +68,5 @@ ALIGN retains the relevant care-setting resource, medicine name, dosage form, do
 ::: {.page-paths}
 **Related:** [How policy evidence is connected](../integration/index.qmd#essential-medicines-lists) · [Scope and limitations](../scope.qmd)
 
-<span class="technical-label">Technical detail</span> [Essential-medicine decision rules](../methods/source-rules.qmd#essential-medicines-lists) · [`essential_medicines` table](../data-model/tables/essential_medicines.qmd)
+<span class="technical-label">Technical detail</span> [Essential-medicine decision rules](../methods/source-rules.qmd#essential-medicines-lists) · `essential_medicines` table
 :::

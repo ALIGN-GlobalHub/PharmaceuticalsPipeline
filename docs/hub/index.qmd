@@ -1,0 +1,102 @@
+---
+title: "About the Global Hub"
+description: "What the ALIGN Global Hub is, who it is for, what it shows, and how it is kept up to date. This page documents the Hub; the Hub itself is a separate, live dashboard."
+---
+
+::: {.hub-live}
+**The Global Hub is live.** This page explains what the Hub is and how its evidence is produced. To explore the products themselves, open the live dashboard.
+
+[Open the live Global Hub](https://align-global-hub.shinyapps.io/global_hub/){.hub-live-link}
+:::
+
+The **ALIGN Global Hub** is an interactive market-intelligence platform for health products. It brings together evidence on clinical development, regulatory status, and policy into one view, so that decision makers can compare products and anticipate what is coming to market.
+
+The ALIGN Consortium is led by the Duke Global Health Innovation Center with the South African Medical Research Council, Keprecon, and ENDA Santé. It supports governments in **Kenya, South Africa, and Senegal** in prioritizing and introducing health products. The Hub is one of its main tools.
+
+## Who it is for, and what it helps decide
+
+@tbl-hub-decisions lists the decisions the Hub is designed to support.
+
+| Decision | The question the Hub helps answer |
+|---|---|
+| **Prioritization** | Which products should be considered, given national needs and constraints? |
+| **Sequencing** | When should a product be introduced, relative to others in the pipeline? |
+| **Financing** | Do the expected timelines line up with budget cycles and funding? |
+| **Readiness** | Is the health system ready to introduce the product and scale it up? |
+
+: Decisions the Hub supports, and the question behind each {#tbl-hub-decisions}
+
+## What you can do on the live Hub
+
+@fig-hub-workflow shows the workflow the Hub is built around.
+
+::: {#fig-hub-workflow}
+```{=html}
+<div class="dg"><div class="dg-flow"><div class="dg-box"><div class="dg-t">Explore</div><div class="dg-x">filter by disease, type and stage</div></div><div class="dg-arrow" aria-hidden="true">→</div><div class="dg-box"><div class="dg-t">Compare</div><div class="dg-x">add products to a cart</div></div><div class="dg-arrow" aria-hidden="true">→</div><div class="dg-box"><div class="dg-t">Interpret</div><div class="dg-x">expected timelines and readiness</div></div><div class="dg-arrow" aria-hidden="true">→</div><div class="dg-box"><div class="dg-t">Decide</div><div class="dg-x">prioritization tool</div></div></div></div>
+```
+
+**Working with the Hub.** The Hub supports a simple workflow: explore, compare, interpret, and decide.
+:::
+
+- **Explore.** The overview page lists every product, with filters by disease, product type, manufacturer, and development stage. Selecting a product shows its details, including its development stage, its authorization status in Kenya, South Africa, and Senegal, its WHO essential medicines listing, and how widely it is approved globally.
+- **See the burden.** For each disease area, the Hub shows the size of the health need, as people at risk and disability-adjusted life years (DALYs).
+- **Look ahead.** For each product, the Hub estimates when it might launch, and shows how uncertain that estimate is.
+- **Compare.** Products added to the comparison cart can be viewed side by side.
+- **Use it in English or French.**
+
+## What is on the Hub
+
+The Hub covers products for **HIV, tuberculosis, malaria, and maternal, newborn and child health**. It shows each product for each of its uses. For example, a pharmaceutical used for tuberculosis and for tuberculosis in people living with HIV appears once for each use (@tbl-hub-product-types).
+
+| Product type | Where its evidence comes from |
+|---|---|
+| Pharmaceuticals and biologics | The [pharmaceutical pipeline](../pharmaceuticals/index.qmd) |
+| Vaccines | The vaccine pipeline |
+| Devices | The device pipeline |
+| Diagnostics | The [pharmaceutical pipeline](../pharmaceuticals/index.qmd) |
+
+: Product types on the Hub and the pipeline behind each {#tbl-hub-product-types}
+
+The Hub concentrates on products where there is still something to decide. A product that is already authorized in all three focus countries is recorded, but it isn't shown as a gap.
+
+### What one product on the Hub is
+
+Every product on the Hub is defined the same way for every product of that type (@tbl-hub-grain). A pharmaceutical is grouped under its concept, such as primaquine, and each distinct formulation or regimen, such as dispersible or short-course primaquine, is its own product linked to that concept, so the Hub can show the concept or expand it to each formulation. A pharmaceutical that differs only in what it is used for is one product, shown once for each of its uses. A vaccine appears once per construct, not once per presentation, and a device appears once per family unless the source names a specific model.
+
+| Product type | One product is | Kept in the data and linked to that product |
+|---|---|---|
+| Pharmaceutical | One pharmaceutical concept (one active ingredient or one fixed combination, such as primaquine). Each distinct formulation or regimen, such as dispersible or short-course primaquine, is its own product linked to that concept | Brands, strengths and presentations. Uses (indications) are recorded on the product, not as separate products |
+| Vaccine | One construct: the antigen, adjuvant and platform together | Each presentation and branded product |
+| Device | One product family, or one model when the source names a specific model | Individual models and items |
+| Diagnostic | One test | Kits and presentations of that test |
+
+: What one Hub product is, for each product type {#tbl-hub-grain}
+
+
+## How the Hub is kept up to date
+
+@fig-hub-flow shows how evidence moves from the pipelines to the Hub.
+
+::: {#fig-hub-flow}
+```{=html}
+<div class="dg"><div class="dg-flow"><div class="dg-box"><div class="dg-t">ALIGN pipelines</div><div class="dg-x">pharmaceuticals, vaccines, devices</div></div><div class="dg-arrow" aria-hidden="true">→</div><div class="dg-box"><div class="dg-t">Dated release</div><div class="dg-x">frozen and checked</div></div><div class="dg-arrow" aria-hidden="true">→</div><div class="dg-box"><div class="dg-t">Global Hub</div><div class="dg-x">corrections from users feed back to the pipelines</div></div></div></div>
+```
+
+**How the pipelines feed the Hub.** The pipelines feed the Hub through dated releases. A release is never changed after it is published.
+:::
+
+- **Releases.** Each update is a new, dated release. Any figure the Hub has shown can be traced back to the release it came from. Each release carries national register corrections, notes on how each product's trials were searched, and expected-timeline calculations.
+- **Corrections.** Users can report a correction from the Hub. It is checked against the original evidence and, if it is accepted, published in the next release.
+- **Held-back evidence.** Evidence that couldn't be confirmed in time for a release is held back, not dropped. It joins a later release once it has been checked.
+
+## How to read it
+
+- An essential medicines listing shows a policy priority. It does not show availability.
+- An authorization shows that a product may be marketed. It does not show that it is used.
+- Launch timelines are estimates, and the uncertainty around them is shown.
+- A product missing from the Hub may not have been nominated, or may not meet the eligibility rules.
+
+::: {.page-paths}
+**Related:** [Eligibility](../shared/eligibility.qmd) · [Pharmaceuticals: results](../pharmaceuticals/results.qmd) · Data model
+
+:::

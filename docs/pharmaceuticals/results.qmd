@@ -1,0 +1,67 @@
+---
+title: "Pharmaceuticals: results"
+description: "What the pharmaceutical pipeline produces, and how to read it."
+---
+
+<span class="technical-label">Results</span>
+
+## What the pipeline produces
+
+@fig-pharma-results shows the three things the pipeline produces.
+
+::: {#fig-pharma-results}
+```{=html}
+<div class="dg"><div class="dg-flow"><div class="dg-box"><div class="dg-t">The pipeline</div></div><div class="dg-arrow" aria-hidden="true">→</div><div class="dg-stack"><div class="dg-box"><div class="dg-t">Full record</div><div class="dg-x">every product, source and decision</div></div><div class="dg-box"><div class="dg-t">Review list</div><div class="dg-x">ambiguous matches, conflicts, proposed new products</div></div><div class="dg-box"><div class="dg-t">Publishable summary</div><div class="dg-x">product–use combinations for the Global Hub</div></div></div></div></div>
+```
+
+**What the pharmaceutical pipeline produces.** A full record of the products, a review list of open questions, and a summary published on the Global Hub.
+:::
+
+- **The full record.** Every product, with all the names and identifiers that support its identity, and every piece of evidence from every source. Nothing is filtered out here.
+- **The review list.** Open questions for a person to decide, each with the evidence behind it.
+- **The publishable summary.** One row per product and use, with only *accepted* evidence. This is what the Global Hub shows.
+
+## Coverage: "present", "not found", and "not checked" are different
+
+For every product and every source, the pipeline records one of five states (@tbl-coverage-states):
+
+| State | Meaning |
+|---|---|
+| **Present** | Accepted evidence was found |
+| **Not found** | The source was searched, and nothing matched |
+| **Ambiguous** | Something matched, but not clearly enough to accept |
+| **Not checked** | The source was not searched for this product |
+| **Source unavailable** | The search failed, for example because the source was offline |
+
+: The five coverage states recorded for every product and source {#tbl-coverage-states}
+
+Only *present* means something was found, and only *not found* means a search came back empty. The other three states support no conclusion either way.
+
+## The October 2026 release
+
+@tbl-oct-release summarizes what the release contains.
+
+| | |
+|---|---|
+| Product–use combinations published | 683 |
+| Distinct products | 380 |
+
+: The October 2026 release in numbers {#tbl-oct-release}
+
+Some evidence could not be checked in time for this release. It is kept, not discarded, so it can be completed and published later.
+
+## The next release
+
+The next release is in preparation. It will include the [recent improvements](how-it-works.qmd#recent-improvements) to the pipeline: more pharmaceuticals recognized under their official names, duplicates grouped into one, and trial links that count only trials where the pharmaceutical is being tested. Because of these changes, some pharmaceuticals and uses will appear, merge or drop out compared with the October release. Until it is published, the Hub shows the October 2026 release.
+
+## Reading the results
+
+- A product can appear several times, once for each use. Count distinct products, not rows, when you want the number of products.
+- Dates are shown only when the source gave one. ALIGN never makes up a day or month.
+- A missing trial link does not mean there are no trials.
+- From the next release, a trial where the pharmaceutical is only a comparison or background treatment is kept on record, but it does not count towards the pharmaceutical's trial evidence or its milestone dates.
+
+::: {.page-paths}
+**Related:** [How it works](how-it-works.qmd) · [About the Global Hub](../hub/index.qmd)
+
+:::

@@ -16,9 +16,9 @@ DrugBank does **not** tell ALIGN that a pharmaceutical is currently authorized, 
 
 Think of DrugBank as an identity index. One source may use a preferred ingredient name, another an alternative spelling, and another an identifier. DrugBank provides a broad set of names and identifiers that improves the chance of recognizing the same pharmaceutical across them.
 
-No identifier system covers every pharmaceutical. ALIGN therefore compares several forms of evidence rather than treating a DrugBank accession, ATC code, RxNorm identifier, or another code as universally available.
+No identifier system covers every pharmaceutical. ALIGN therefore compares several forms of evidence rather than treating a DrugBank accession, ATC code, RxNorm identifier, or another code as universally available (@fig-baseline-identifier-coverage).
 
-![Identifier coverage varies across the DrugBank-based pharmaceutical baseline.](../assets/figures/baseline-identifier-coverage.png){#fig-baseline-identifier-coverage fig-alt="Horizontal bars show that identifier families cover different proportions of the current DrugBank-based pharmaceutical baseline." width="100%"}
+![**Identifier coverage in the pharmaceutical baseline.** Identifier coverage varies across the DrugBank-based pharmaceutical baseline.](../assets/figures/baseline-identifier-coverage.svg){#fig-baseline-identifier-coverage fig-alt="Horizontal bars show that identifier families cover different proportions of the current DrugBank-based pharmaceutical baseline." width="100%"}
 
 The denominator is the current DrugBank-based baseline used by the pipeline. Release details are retained with the licensed capture and should be reported when the baseline is refreshed.
 
@@ -53,7 +53,7 @@ A pharmaceutical can belong to several DrugBank categories. ALIGN keeps those ca
 DrugBank downloads require authenticated access and are governed by the [DrugBank terms of use](https://go.drugbank.com/legal/terms_of_use). The [DrugBank data-product help centre](https://dev.drugbank.com/) may require login for some documentation. ALIGN retains release context and accessions but does not reproduce licensed row-level content on this site.
 
 ::: {.page-paths}
-**Related:** [How ALIGN connects records](../integration/index.qmd) · [What the data contains](../data-model/index.qmd)
+**Related:** [How ALIGN connects records](../integration/index.qmd) · What the data contains
 
-<span class="technical-label">Technical detail</span> [Names, identifiers, and search](../methods/names-identifiers.qmd) · [`drug_reference` table](../data-model/tables/drug_reference.qmd)
+<span class="technical-label">Technical detail</span> [Names, identifiers, and search](../methods/names-identifiers.qmd) · `drug_reference` table
 :::

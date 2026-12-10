@@ -15,14 +15,15 @@ ALIGN addresses this by building a shared pharmaceutical identity and attaching 
 
 ## The evidence journey
 
-```{mermaid}
-%%| label: fig-align-journey
-%%| fig-cap: "ALIGN collects evidence, checks which records refer to the same pharmaceutical, and publishes a traceable profile."
-flowchart LR
-    A["1. Collect evidence<br/>lists · regulators · WHO · studies · partners"] --> B["2. Connect records<br/>compare names and trusted identifiers"]
-    B --> C["3. Publish a profile<br/>keep each source, date, status, and original value"]
-    B --> D["Needs review<br/>conflicting or uncertain evidence"]
+@fig-align-journey shows the journey from source records to a published profile.
+
+::: {#fig-align-journey}
+```{=html}
+<div class="dg"><div class="dg-flow"><div class="dg-box"><div class="dg-t">Collect evidence</div><div class="dg-x">lists, regulators, WHO, studies, partners</div></div><div class="dg-arrow" aria-hidden="true">→</div><div class="dg-box"><div class="dg-t">Connect records</div><div class="dg-x">compare names and trusted identifiers; uncertain cases go to review</div></div><div class="dg-arrow" aria-hidden="true">→</div><div class="dg-box"><div class="dg-t">Publish a profile</div><div class="dg-x">keep each source, date, status, and original value</div></div></div></div>
 ```
+
+**The evidence journey.** ALIGN collects evidence, checks which records refer to the same pharmaceutical, and publishes a traceable profile.
+:::
 
 ### 1. Collect evidence
 
@@ -50,6 +51,8 @@ This example is intentionally generic. A real decision also considers combinatio
 
 ## Five signals that should not be confused
 
+@tbl-five-signals compares the five signals.
+
 | Signal | Question it answers | It does not prove |
 |---|---|---|
 | Essential-medicine policy | Is this a priority in a named list and context? | Authorization, stock, procurement, or use |
@@ -57,6 +60,8 @@ This example is intentionally generic. A real decision also considers combinatio
 | WHO prequalification | Has WHO assessed this ingredient or product through the relevant programme? | Permission to market in every country |
 | Clinical evidence | How has this pharmaceutical been studied in the selected records? | Effectiveness, safety, or approval by itself |
 | Product-development evidence | Where does another initiative place a candidate in development? | Eventual approval or access |
+
+: Five evidence signals, the question each answers, and what it does not prove {#tbl-five-signals}
 
 ## How the pipeline grows
 
@@ -96,7 +101,7 @@ The consolidated publication separates pharmaceutical identity from repeated evi
 
 - Which source name and matching evidence support each connection?
 
-See [what the ALIGN data contains](../data-model/index.qmd) for a reader-centred view of the result.
+See what the ALIGN data contains for a reader-centred view of the result.
 
 ::: {.page-paths}
 **Continue:** [Where the evidence comes from](../sources/index.qmd) · [How ALIGN connects records](../integration/index.qmd)

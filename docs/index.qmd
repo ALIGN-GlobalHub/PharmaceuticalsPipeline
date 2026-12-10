@@ -1,122 +1,118 @@
 ---
-title: "ALIGN Pharmaceutical Pipeline"
-subtitle: "Connecting evidence about pharmaceutical identity, priority, authorization, quality, and development"
-description: "A plain-language guide to what ALIGN connects, why it matters, and how to explore the evidence."
+pagetitle: "ALIGN Pipelines"
+description: "An overview of the ALIGN pharmaceutical pipeline and how its results reach the Global Hub."
 page-layout: full
+title-block-banner: false
+toc: false
+sidebar: false
 ---
 
+```{=html}
+<section class="home-hero column-screen" aria-label="ALIGN Pipelines">
+  <div class="home-inner">
+    <p class="home-title" role="heading" aria-level="1">One traceable profile for every pharmaceutical ALIGN tracks</p>
+    <p>The ALIGN pharmaceutical pipeline finds, identifies, and documents pharmaceuticals for HIV, tuberculosis, malaria, and maternal, newborn and child health. This site documents how it works. Its results are live on the ALIGN Global Hub.</p>
+    <p class="home-actions"><a class="home-cta" href="https://align-global-hub.shinyapps.io/global_hub/">Open the live Global Hub</a><a class="home-cta-secondary" href="pharmaceuticals/how-it-works.html">How the pipeline works</a></p>
+  </div>
+</section>
+<div class="home-band">
+  <ul class="home-facts">
+    <li><b>5</b><span>kinds of evidence: policy lists, regulators, WHO, FDA, trials</span></li>
+    <li><b>4</b><span>disease areas</span></li>
+    <li><b>3</b><span>focus countries: Kenya, South Africa, Senegal</span></li>
+  </ul>
+  <img src="assets/brand/align-logo-partners.png" alt="ALIGN Consortium: Duke, Keprecon, South African Medical Research Council, ENDA Santé">
+</div>
+```
+
 ::: {.hero-panel}
-Pharmaceutical evidence is scattered across databases that were built for different purposes. The same pharmaceutical may appear under an ingredient name in one source, a brand name in another, and a research code in a third.
-
-**ALIGN connects those records into a traceable pharmaceutical profile.** It shows what each source says without treating policy priority, marketing authorization, WHO prequalification, clinical research, or product development as if they meant the same thing.
+Evidence about health products is scattered. A pharmaceutical, vaccine, or device can appear under different names in a funder's priority list, a clinical trial registry, a national register, and a WHO list. **ALIGN brings these records together into one traceable profile per product.** This site covers the pharmaceutical pipeline, which covers small-molecule drugs, biologics and microbicides. Documentation for the vaccine and device pipelines will follow.
 :::
 
-## What ALIGN helps people understand
+## The five steps the pipeline follows
 
-For a pharmaceutical tracked by ALIGN, readers can bring together evidence about six different questions:
+@fig-shared-shape shows the five steps, from finding a candidate to publishing it.
 
-::: {.grid}
+::: {#fig-shared-shape}
+```{=html}
+<div class="dg"><div class="dg-flow"><div class="dg-stack"><div class="dg-box"><div class="dg-t">Broad scan</div><div class="dg-x">clinical trials for priority conditions</div></div><div class="dg-box"><div class="dg-t">Nominated list</div><div class="dg-x">products named by funders and experts</div></div></div><div class="dg-arrow" aria-hidden="true">→</div><div class="dg-box"><div class="dg-t">Identity</div><div class="dg-x">what counts as the same product?</div></div><div class="dg-arrow" aria-hidden="true">→</div><div class="dg-box"><div class="dg-t">Evidence</div><div class="dg-x">policy lists, regulators, WHO, trials</div></div><div class="dg-arrow" aria-hidden="true">→</div><div class="dg-box"><div class="dg-t">Review</div><div class="dg-x">rules, then AI-assisted judgment, then people</div></div><div class="dg-arrow" aria-hidden="true">→</div><div class="dg-box"><div class="dg-t">Publication</div><div class="dg-x">data model and Global Hub</div></div></div></div>
+```
 
-::: {.g-col-12 .g-col-md-4}
-::: {.evidence-card}
-### What is it?
-
-Names and identifiers help recognize the same pharmaceutical across sources.
-:::
+**The five steps the pipeline follows.** Every ALIGN pipeline follows the same five steps. They differ mostly in how they decide what counts as one product.
 :::
 
-::: {.g-col-12 .g-col-md-4}
-::: {.evidence-card}
-### Is it a policy priority?
+1. **Find candidates.** A product enters through one of two doors: a [broad scan of clinical trials](shared/clinical-trials-scan.qmd) for the conditions ALIGN covers, or a [nominated list](shared/entry-points.qmd) of products that funders, partners, and experts asked ALIGN to track.
+2. **Decide what counts as one product.** For a pharmaceutical, this is the active ingredient, or the exact set of ingredients for a combination, identified by its WHO International Nonproprietary Name.
+3. **Gather evidence.** Each product is looked up on essential medicines lists, in national registers in Kenya, South Africa, and Senegal, in WHO quality-assurance programmes, at the US FDA, and in clinical trial registries.
+4. **Review uncertain links.** Clear-cut matches are accepted by fixed rules. Harder cases get an AI-assisted judgment, and anything still uncertain goes to a person. See [how links are reviewed](shared/adjudication.qmd).
+5. **Publish.** Accepted evidence is frozen into a versioned release and shown on the [live Global Hub](https://align-global-hub.shinyapps.io/global_hub/).
 
-Global and national Essential Medicines Lists show whether it is recommended as a priority in a particular policy context.
-:::
-:::
+## The pharmaceutical pipeline
 
-::: {.g-col-12 .g-col-md-4}
-::: {.evidence-card}
-### Where is it authorized?
+```{=html}
+<div class="pipeline-cards">
+  <a class="pipeline-card is-pharma" href="pharmaceuticals/index.html">
+    <span class="pc-name">Pharmaceuticals</span>
+    <dl><dt>One product is</dt><dd>an active ingredient, or an exact combination</dd>
+    <dt>Identities from</dt><dd>WHO INN, DrugBank, RxNorm</dd>
+    <dt>Evidence from</dt><dd>policy lists, national regulators, WHO, the US FDA and clinical trials</dd></dl>
+    <span class="pc-more">Read about pharmaceuticals</span>
+  </a>
+  <a class="pipeline-card is-pharma" href="pharmaceuticals/how-it-works.html">
+    <span class="pc-name">How it works</span>
+    <dl><dt>Stages</dt><dd>names, identity, evidence, classification, publication</dd>
+    <dt>Recent improvements</dt><dd>official names for every ingredient, duplicates grouped, clearer trial links</dd>
+    <dt>Worked example</dt><dd>pravastatin, from four rows to one pharmaceutical</dd></dl>
+    <span class="pc-more">See the pipeline step by step</span>
+  </a>
+  <a class="pipeline-card is-pharma" href="pharmaceuticals/results.html">
+    <span class="pc-name">Results</span>
+    <dl><dt>On the Hub</dt><dd>16 October 2026: 683 product–use combinations, 380 products</dd>
+    <dt>Next release</dt><dd>in preparation</dd>
+    <dt>Reading them</dt><dd>present, not found and not checked are different</dd></dl>
+    <span class="pc-more">Read the results</span>
+  </a>
+</div>
+```
 
-National and reference-authority records describe permission to market particular products and presentations.
-:::
-:::
+[About the Global Hub](hub/index.qmd) explains what the dashboard shows.
 
-::: {.g-col-12 .g-col-md-4}
-::: {.evidence-card}
-### Is there a WHO quality signal?
+## How to read the evidence
 
-WHO prequalification records show products or ingredients assessed through an international quality-assurance process.
-:::
-:::
-
-::: {.g-col-12 .g-col-md-4}
-::: {.evidence-card}
-### How is it being studied?
-
-Selected clinical-study records add evidence about development phase, conditions, populations, and reported results.
-:::
-:::
-
-::: {.g-col-12 .g-col-md-4}
-::: {.evidence-card}
-### Where is it in development?
-
-Collaboration with Impact Global Health adds product-development context for overlapping pharmaceutical candidates.
-:::
-:::
-
-:::
-
-## Why connecting the evidence matters
-
-No single source can describe the whole path from a pharmaceutical idea to policy relevance and use. A product can be in clinical research without being authorized. It can be authorized without appearing on an Essential Medicines List. WHO prequalification is an international quality signal, not permission to market in every country.
-
-ALIGN keeps these distinctions visible while making it possible to examine the evidence together. This supports horizon scanning: the structured, repeated observation of emerging and established pharmaceuticals so that changes, gaps, and promising candidates can be noticed earlier.
-
-::: {.callout-important title="Interpret the evidence carefully"}
-ALIGN is an evidence-integration resource, not a regulatory decision, clinical recommendation, or statement of current availability. Absence from ALIGN does not prove that a pharmaceutical or record does not exist elsewhere. See [scope and limitations](scope.qmd).
-:::
-
-## Choose your path
+These cautions apply to every result ALIGN publishes:
 
 ::: {.grid}
 
 ::: {.g-col-12 .g-col-md-6}
-::: {.reader-card}
-### [How ALIGN works](pipeline/index.qmd)
-
-Start with the problem, follow an illustrative record through the pipeline, and learn what the resulting evidence means.
+::: {.evidence-card}
+### A listing is not availability
+An essential medicines list shows that a product is a policy priority. It does not show that it is in stock.
 :::
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-::: {.reader-card}
-### [Where the evidence comes from](sources/index.qmd)
-
-Understand each database or partner resource, the question it answers, current coverage, and important limitations.
+::: {.evidence-card}
+### An authorization is not use
+A national registration shows that a product may be marketed. It does not show that it is used.
 :::
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-::: {.reader-card}
-### [How ALIGN connects records](integration/index.qmd)
-
-See how different names and identifiers are compared, why uncertain cases remain visible, and what is preserved from every source.
+::: {.evidence-card}
+### A trial is not proof of efficacy
+A trial link records how a product is being studied. It doesn't show that the product works.
 :::
 :::
 
 ::: {.g-col-12 .g-col-md-6}
-::: {.reader-card}
-### [Explore and use the data](data-model/index.qmd)
-
-Learn what the published data contains, which questions it can answer, and how to request API access.
+::: {.evidence-card}
+### Absence is not proof
+A gap can mean that a source was not searched, that the search failed, or that nothing was found in the version searched. ALIGN records which of these applies.
 :::
 :::
 
 :::
 
-## Current publication status
-
-The current consolidated publication is a developing research dataset. Source captures are much larger than the reviewed records presently published in the consolidated model, and integration coverage differs by source. Every source page states the relevant edition or snapshot and explains what its counts represent.
-
-Technical readers can go directly to [methods and technical reference](methods/index.qmd), the [technical data model](data-model/technical-model.qmd), or the [table dictionary](data-model/tables/index.qmd).
+::: {.page-paths}
+**Shared methods:** [Two ways in](shared/entry-points.qmd) · [Clinical trial scan](shared/clinical-trials-scan.qmd) · [How links are reviewed](shared/adjudication.qmd) · [Eligibility](shared/eligibility.qmd)
+:::

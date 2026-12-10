@@ -29,6 +29,8 @@ Some connected sources cover more than pharmaceuticals. WHO publishes prequalifi
 
 ## What the evidence does not mean
 
+@tbl-safe-interpretation sets out what each kind of evidence supports, and what not to infer from it.
+
 | Evidence in ALIGN | Safe interpretation | Do not infer |
 |---|---|---|
 | Essential-medicine entry | The pharmaceutical is a policy priority within a named list, edition, and context. | Current authorization, procurement, stock, use, or availability. |
@@ -37,7 +39,11 @@ Some connected sources cover more than pharmaceuticals. WHO publishes prequalifi
 | Clinical-study link | A selected study record was associated with the pharmaceutical under ALIGN rules. | Efficacy, safety, approval, or a positive study result. |
 | Product-development record | Another initiative tracks an overlapping candidate or product. | That every record is a pharmaceutical or that every candidate will reach the market. |
 
+: Safe interpretations of each kind of evidence {#tbl-safe-interpretation}
+
 ## Current source snapshots
+
+@tbl-source-snapshots lists the source snapshots behind the current publication.
 
 | Source family | Current ALIGN material | Publication status |
 |---|---|---|
@@ -48,6 +54,8 @@ Some connected sources cover more than pharmaceuticals. WHO publishes prequalifi
 | WHO prequalification | WHO product-family captures from March 2026 | Pharmaceuticals integrated; other families separate |
 | ClinicalTrials.gov | Selected studies in the consolidated export dated July 2026 | Selected evidence set, not a full mirror |
 | Impact Global Health | Collaboration extract dated June 2026 | Pharmaceutical overlap integrated; other product types separate |
+
+: Source snapshots behind the current publication {#tbl-source-snapshots}
 
 Source websites can change after ALIGN captures them. A page update date is not the same as a source edition or data-capture date.
 

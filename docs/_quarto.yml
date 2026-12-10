@@ -2,90 +2,118 @@ project:
   type: website
   output-dir: _site
   execute-dir: project
+  resources:
+    - assets/fonts/*.woff2
+    - assets/fonts/LICENSE-*.txt
+    - assets/brand/*.png
   render:
     - index.qmd
+    - shared/*.qmd
+    - pharmaceuticals/*.qmd
+    - hub/index.qmd
     - scope.qmd
     - glossary.qmd
     - pipeline/index.qmd
     - pipeline/process.qmd
     - sources/*.qmd
     - integration/index.qmd
-    - data-model/index.qmd
-    - data-model/technical-model.qmd
-    - data-model/api.qmd
-    - data-model/tables/*.qmd
     - methods/*.qmd
 
 website:
-  title: "ALIGN Pharmaceutical Pipeline"
-  description: "Documentation for the ALIGN pharmaceutical evidence pipeline."
+  title: "ALIGN Pharmaceuticals Pipeline"
+  description: "How the ALIGN pharmaceutical pipeline finds, identifies, and documents pharmaceuticals for the Global Hub."
   site-url: https://align-globalhub.github.io/PharmaceuticalsPipeline/
   repo-url: https://github.com/ALIGN-GlobalHub/PharmaceuticalsPipeline
   repo-subdir: docs
   repo-actions: [issue]
   favicon: assets/favicon.svg
   page-navigation: true
+  bread-crumbs: false
   search: true
   navbar:
+    logo: assets/brand/align-logo.png
+    logo-alt: "ALIGN Consortium"
+    title: "Pharmaceuticals Pipeline"
     left:
-      - href: index.qmd
-        text: Home
-      - href: pipeline/index.qmd
+      - href: pharmaceuticals/index.qmd
+        text: Pharmaceuticals
+      - href: pharmaceuticals/how-it-works.qmd
         text: How it works
-      - href: sources/index.qmd
-        text: Sources
-      - href: integration/index.qmd
-        text: Connecting records
-      - href: data-model/index.qmd
-        text: Explore data
-      - href: methods/index.qmd
-        text: Methods
+      - href: shared/eligibility.qmd
+        text: Shared methods
+      - href: hub/index.qmd
+        text: About the Hub
+    right:
+      - href: https://align-global-hub.shinyapps.io/global_hub/
+        text: "Open the live Global Hub"
   sidebar:
     style: docked
     collapse-level: 1
     contents:
-      - index.qmd
-      - section: "Start here"
+      - text: "Overview"
+        href: index.qmd
+      - section: "Pharmaceuticals"
         contents:
-          - pipeline/index.qmd
-          - scope.qmd
-          - glossary.qmd
-      - href: sources/index.qmd
-        text: "Where the evidence comes from"
-      - section: "Evidence sources"
+          - pharmaceuticals/index.qmd
+          - pharmaceuticals/how-it-works.qmd
+          - pharmaceuticals/results.qmd
+          - section: "Evidence sources explained"
+            contents:
+              - pharmaceuticals/about.qmd
+              - pipeline/index.qmd
+              - sources/index.qmd
+              - sources/drugbank.qmd
+              - sources/essential-medicines-lists.qmd
+              - sources/national-marketing-authorization.qmd
+              - sources/global-marketing-authorization.qmd
+              - sources/who-prequalification.qmd
+              - sources/clinical-trials.qmd
+              - sources/impact-global-health.qmd
+              - integration/index.qmd
+              - scope.qmd
+              - glossary.qmd
+      - section: "Shared methods"
         contents:
-          - sources/drugbank.qmd
-          - sources/essential-medicines-lists.qmd
-          - sources/national-marketing-authorization.qmd
-          - sources/global-marketing-authorization.qmd
-          - sources/who-prequalification.qmd
-          - sources/clinical-trials.qmd
-          - sources/impact-global-health.qmd
-      - href: integration/index.qmd
-        text: "How ALIGN connects records"
-      - section: "Explore and use the data"
-        contents:
-          - data-model/index.qmd
-          - data-model/api.qmd
-      - section: "Methods and technical reference"
+          - shared/eligibility.qmd
+          - shared/entry-points.qmd
+          - shared/clinical-trials-scan.qmd
+          - shared/adjudication.qmd
+      - section: "Methods in detail"
         contents:
           - methods/index.qmd
           - pipeline/process.qmd
           - methods/names-identifiers.qmd
           - methods/source-rules.qmd
           - methods/validation-governance.qmd
-          - data-model/technical-model.qmd
-          - section: "Table dictionary"
-            contents: data-model/tables/*
+      - text: "About the Global Hub"
+        href: hub/index.qmd
+      - text: "Open the live Global Hub"
+        href: https://align-global-hub.shinyapps.io/global_hub/
   page-footer:
-    left: "ALIGN Consortium"
-    right: "Built with [Quarto](https://quarto.org/)"
+    background: light
+    left: |
+      [![](/assets/brand/align-logo.png){.footer-logo .nolightbox fig-alt="ALIGN Consortium"}](/index.qmd)
+
+      Led by the Duke Global Health Innovation Center with the South African Medical Research Council, Keprecon, and ENDA Santé.
+    center: |
+      [align@duke.edu](mailto:align@duke.edu)
+
+      [alignconsortium.org](https://alignconsortium.org)
+
+      [Subscribe to the newsletter](https://mailchi.mp/b511084f3335/subscribe-to-align-consortium)
+
+      [Open the live Global Hub](https://align-global-hub.shinyapps.io/global_hub/)
+    right: |
+      Built with [Quarto](https://quarto.org/)
 
 format:
   html:
     theme:
       - cosmo
       - styles.scss
+    css: assets/fonts/fonts.css
+    page-layout: full
+    title-block-banner: true
     toc: true
     toc-depth: 3
     code-fold: true
@@ -95,9 +123,8 @@ format:
     lightbox: true
 
 execute:
-  enabled: false
   echo: false
   warning: false
   message: false
+  freeze: auto
 
-jupyter: python3

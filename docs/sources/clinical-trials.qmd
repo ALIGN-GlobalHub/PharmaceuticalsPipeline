@@ -20,9 +20,9 @@ Intervention names are entered by the source submitter and can differ from the n
 
 The consolidated export dated July 2026 contains **38 selected studies**. These are Phase II-or-later records retained for their role in the current ALIGN condition-focused evidence set. They are not a copy or statistical sample of all ClinicalTrials.gov studies.
 
-The selection process begins with pharmaceuticals already known to ALIGN, retrieves candidate studies, applies phase and condition criteria, and retains complementary study roles while avoiding duplicate NCT identifiers.
+The selection process begins with pharmaceuticals already known to ALIGN, retrieves candidate studies, applies phase and condition criteria, and retains complementary study roles while avoiding duplicate NCT identifiers (@fig-clinical-trial-phases).
 
-![Most studies in the current 38-record ALIGN selection report Phase II or Phase III.](../assets/figures/sources/clinical-trial-phases.svg){#fig-clinical-trial-phases fig-alt="Horizontal bars show the reported phase distribution among 38 studies selected by ALIGN, not among all ClinicalTrials.gov studies." width="100%"}
+![**Reported phase of the selected studies.** Most studies in the current 38-record ALIGN selection report Phase II or Phase III.](../assets/figures/sources/clinical-trial-phases.svg){#fig-clinical-trial-phases fig-alt="Horizontal bars show the reported phase distribution among 38 studies selected by ALIGN, not among all ClinicalTrials.gov studies." width="100%"}
 
 ## What ALIGN captures
 
@@ -55,5 +55,5 @@ Through the [ClinicalTrials.gov API v2](https://clinicaltrials.gov/data-api/api)
 ::: {.page-paths}
 **Related:** [How clinical studies are selected](../integration/index.qmd#clinical-trial-enrichment) · [Scope and limitations](../scope.qmd)
 
-<span class="technical-label">Technical detail</span> [Clinical-study decision rules](../methods/source-rules.qmd#clinicaltrials.gov) · [`clinical_trials` table](../data-model/tables/clinical_trials.qmd)
+<span class="technical-label">Technical detail</span> [Clinical-study decision rules](../methods/source-rules.qmd#clinicaltrials.gov) · `clinical_trials` table
 :::

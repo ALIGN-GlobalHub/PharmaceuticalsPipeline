@@ -26,9 +26,9 @@ Neither initiative replaces the other's terminology, ownership, or methods.
 
 ## Current captured scope
 
-The collaboration extract dated June 2026 contains **2,264 records across all product types**. Pharmaceuticals are the largest single product group, but the extract also contains diagnostics, vaccines, biologics, and other health products.
+The collaboration extract dated June 2026 contains **2,264 records across all product types**. Pharmaceuticals are the largest single product group, but the extract also contains diagnostics, vaccines, biologics, and other health products (@fig-impact-global-health-stages).
 
-![The current collaboration extract spans several development stages and includes product types beyond pharmaceuticals.](../assets/figures/sources/impact-global-health-stages.svg){#fig-impact-global-health-stages fig-alt="Horizontal bars show development stages across 2,264 records in the Impact Global Health collaboration extract; the figure includes all product types, not only pharmaceuticals." width="100%"}
+![**Development stages in the collaboration extract.** The current collaboration extract spans several development stages and includes product types beyond pharmaceuticals.](../assets/figures/sources/impact-global-health-stages.svg){#fig-impact-global-health-stages fig-alt="Horizontal bars show development stages across 2,264 records in the Impact Global Health collaboration extract; the figure includes all product types, not only pharmaceuticals." width="100%"}
 
 This figure describes the full extract. It should not be read as the stage distribution of pharmaceuticals already connected to ALIGN.
 
@@ -65,5 +65,5 @@ The [Impact Global Health methodology](https://cdn.impactglobalhealth.org/media/
 ::: {.page-paths}
 **Related:** [How the collaboration fits into ALIGN](../pipeline/index.qmd#cross-initiative-collaboration) · [Impact Global Health product pipeline](https://pipeline.impactglobalhealth.org/)
 
-<span class="technical-label">Technical detail</span> [Cross-initiative decision rules](../methods/source-rules.qmd#impact-global-health) · [`igh_membership` table](../data-model/tables/igh_membership.qmd)
+<span class="technical-label">Technical detail</span> [Cross-initiative decision rules](../methods/source-rules.qmd#impact-global-health) · `igh_membership` table
 :::

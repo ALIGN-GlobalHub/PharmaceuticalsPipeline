@@ -40,7 +40,7 @@ The original item published by an upstream source. Technical pages may also call
 The substance in a pharmaceutical product that produces its intended effect. WHO can prequalify sources of active ingredients separately from finished products.
 
 **Essential Medicines List (EML)**  
-A policy list of medicines considered priorities for a population or health system. Inclusion does not by itself show authorization, stock, procurement, or use.
+A policy list of pharmaceuticals considered priorities for a population or health system. Inclusion does not by itself show authorization, stock, procurement, or use.
 
 **Finished pharmaceutical product (FPP)**  
 A product in its final dosage form, such as a tablet of a particular strength, ready for supply or use.
@@ -57,7 +57,7 @@ A regulatory authority or regional system documented by WHO as meeting requireme
 ## Identifier and terminology systems
 
 **ATC code**  
-A code from the Anatomical Therapeutic Chemical classification system that groups medicines by the organs or systems on which they act and their therapeutic, pharmacological, and chemical properties.
+A code from the Anatomical Therapeutic Chemical classification system that groups pharmaceuticals by the organs or systems on which they act and their therapeutic, pharmacological, and chemical properties.
 
 **CAS number**  
 An identifier assigned by the Chemical Abstracts Service to a chemical substance.

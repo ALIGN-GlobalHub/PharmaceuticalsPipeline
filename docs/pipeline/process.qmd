@@ -10,6 +10,8 @@ An integration cycle brings one evidence source into the current pharmaceutical 
 
 ## Roles and timing
 
+@tbl-roles lists the pipeline responsibility for each concern.
+
 | Concern | Pipeline responsibility |
 |---|---|
 | Trigger | A planned source refresh, a new source, or an approved correction |
@@ -17,18 +19,21 @@ An integration cycle brings one evidence source into the current pharmaceutical 
 | Human judgment | Source acceptance rules, ambiguous identities, conflicts, new-pharmaceutical candidates, and sampled evidence review |
 | Completion | The source snapshot, outcomes, validation results, review items, and publication state are recorded |
 
+: Pipeline responsibilities by concern {#tbl-roles}
+
 Source update cadence varies. A cycle should record the source's stated cadence and the actual capture date rather than imply one schedule for all databases.
 
 ## Cycle overview
 
-```{mermaid}
-%%| label: fig-integration-cycle
-%%| fig-cap: "A source integration is complete only after capture, matching, review, validation, and publication."
-flowchart LR
-    A["Define<br/>source and rules"] --> B["Capture<br/>dated snapshot"] --> C["Harmonize<br/>keep originals"]
-    C --> D["Search<br/>names and identifiers"] --> E["Review<br/>uncertainty"] --> F["Validate<br/>links and counts"]
-    F --> G["Publish<br/>traceable state"]
+@fig-integration-cycle shows the steps of one integration cycle.
+
+::: {#fig-integration-cycle}
+```{=html}
+<div class="dg"><div class="dg-ladder"><div class="dg-rung"><div class="dg-box"><div class="dg-t">Define</div><div class="dg-x">the source and its rules</div></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">Capture</div><div class="dg-x">a dated snapshot</div></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">Harmonize</div><div class="dg-x">into a common structure, keeping the originals</div></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">Search</div><div class="dg-x">names and identifiers</div></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">Review</div><div class="dg-x">anything uncertain</div></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">Validate</div><div class="dg-x">links and counts</div></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-box dg-end"><div class="dg-t">Publish</div><div class="dg-x">a new, traceable state</div></div></div></div>
 ```
+
+**The source integration cycle.** A source integration is complete only after capture, matching, review, validation, and publication.
+:::
 
 ## 1. Define the source and acceptance rules
 
@@ -135,5 +140,5 @@ If publication validation fails, the prior accepted state remains the reference 
 ::: {.page-paths}
 **Return to explanation:** [How ALIGN works](index.qmd) · [How ALIGN connects records](../integration/index.qmd)
 
-<span class="technical-label">Related methods</span> [Names, identifiers, and search](../methods/names-identifiers.qmd) · [Validation and governance](../methods/validation-governance.qmd) · [Technical data model](../data-model/technical-model.qmd)
+<span class="technical-label">Related methods</span> [Names, identifiers, and search](../methods/names-identifiers.qmd) · [Validation and governance](../methods/validation-governance.qmd) · Technical data model
 :::

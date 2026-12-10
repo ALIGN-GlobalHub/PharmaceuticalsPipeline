@@ -1,0 +1,63 @@
+---
+title: "How links are reviewed"
+description: "How ALIGN decides whether a source record refers to a product it tracks: fixed rules first, then AI-assisted judgment, then people."
+---
+
+<span class="technical-label">Shared method</span>
+
+The hardest question in every pipeline is a simple one: **is this record about the same product?** A national register may list "Misoprostol 200 mcg tablets (Brand X)". A trial may test "MSP-200". A funder's list may simply say "misoprostol". ALIGN has to decide which of these refer to the product it tracks, and how closely.
+
+It answers in three tiers. Each tier handles only what the tier before it couldn't decide (@fig-adjudication).
+
+::: {#fig-adjudication}
+```{=html}
+<div class="dg"><div class="dg-ladder"><div class="dg-rung"><div class="dg-box"><div class="dg-t">Tier 1 · Fixed rules</div><div class="dg-x">one exact, unambiguous match?</div></div><div class="dg-side"><span class="dg-sl">yes →</span><span class="dg-so">Accepted</span></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">Tier 2 · AI-assisted judgment</div><div class="dg-x">reads a bounded evidence packet</div></div><div class="dg-side"><span class="dg-sl">confident, and allowed →</span><span class="dg-so">Accepted</span></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">Tier 3 · Human review</div><div class="dg-x">decides everything still open</div></div><div class="dg-side"><span class="dg-sl">decision →</span><span class="dg-so">Accepted or rejected</span></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-box dg-end"><div class="dg-t">Still uncertain</div><div class="dg-x">left unresolved, and kept on record</div></div></div></div>
+```
+
+**The three review tiers.** A possible link moves down a tier only when the tier above cannot decide it. Every decision keeps the evidence it was based on.
+:::
+
+## Tier 1: fixed rules
+
+Most links are settled here, by rules that give the same answer every time:
+
+- **Exact matches only.** Names are compared after tidying up case, spacing, and trademark symbols. "Almost the same" spelling is never enough to accept a link.
+- **One answer only.** If the evidence points to two or more products, the link is set aside as *ambiguous*. It is not resolved by picking one.
+- **Evidence must agree.** If the name points to one product and an identifier points to another, the link is marked as a *conflict*.
+- **The right level of detail.** A link is accepted only at the level the evidence supports. A trial that tests a vaccine does not make the trial's product name a brand name. A code that describes a *type* of vaccine does not identify a specific product.
+
+## Tier 2: AI-assisted judgment
+
+For the cases the rules can't settle, a large language model reads a short, fixed packet of evidence and gives a structured answer: accept, reject, or abstain. It must also give a reason, a confidence level, and the evidence it relied on. It may use only the evidence in the packet. It cannot browse, and it cannot draw on its own memory of products.
+
+The model runs on a secure institutional server. Every judgment is stored with the model version, the instructions it was given, and its reasoning, so it can be audited and repeated.
+
+In the pharmaceutical pipeline, the AI only makes suggestions. A fixed rule or a person makes every final decision.
+
+## Tier 3: human review
+
+People review whatever is still open: conflicts, ambiguous matches, low-confidence or deferred judgments, and proposed new products. A reviewer can overrule an AI judgment, but the record of that judgment is kept.
+
+## A worked example
+
+@tbl-adj-example follows a single source record through the three tiers.
+
+| Source record | Tier 1: rules | Tier 2: AI | Tier 3: person | Outcome |
+|---|---|---|---|---|
+| WHO list: "misoprostol" | Exact match to the INN | (not needed) | (not needed) | Linked |
+| Register: "Misoprostol 200mcg tab" | Strength and form are removed, then the name matches exactly | (not needed) | (not needed) | Linked to the ingredient, and the presentation is kept |
+| Trial: "MSP-200" | No exact match | "Probably misoprostol, but this code isn't confirmed by the trial record." Medium confidence. | Checks the trial record | Accepted or rejected, with the reason |
+| Register: "Misoprostol + mifepristone pack" | Ambiguous: the record names two ingredients | Abstains | Decides | Linked to the combination, **not** to misoprostol alone |
+
+: One source record followed through the three review tiers {#tbl-adj-example}
+
+*The records above are illustrative examples, not real records.*
+
+## What "finished" means
+
+A finished update doesn't mean every product was resolved. ALIGN reports how many links are still pending or unresolved, and these numbers are part of the result.
+
+::: {.page-paths}
+**Related:** [Two ways in](entry-points.qmd) · [Clinical trial scan](clinical-trials-scan.qmd)
+
+:::

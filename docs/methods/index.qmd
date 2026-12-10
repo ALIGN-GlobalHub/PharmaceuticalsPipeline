@@ -17,11 +17,11 @@ These pages explain how ALIGN produces the evidence described in the reader-faci
 
 ## Publication and access
 
-- [Technical data model](../data-model/technical-model.qmd) — keys, relationships, and join guidance.
+- Technical data model — keys, relationships, and join guidance.
 
-- [Table dictionary](../data-model/tables/index.qmd) — generated documentation for every public consolidated table.
+- Table dictionary — generated documentation for every public consolidated table.
 
-- [API access and examples](../data-model/api.qmd) — Supabase endpoint patterns in R and Python.
+- API access and examples — Supabase endpoint patterns in R and Python.
 
 ## Code and contributor context
 

@@ -16,18 +16,15 @@ Imagine three records:
 
 3. a clinical study uses a sponsor's intervention label.
 
-ALIGN does not combine those rows into one record. It asks whether each row can be linked to the same pharmaceutical identity, then keeps the list entry, authorization, and study as separate evidence.
+ALIGN does not combine those rows into one record. It asks whether each row can be linked to the same pharmaceutical identity, then keeps the list entry, authorization, and study as separate evidence (@fig-plain-matching).
 
-```{mermaid}
-%%| label: fig-plain-matching
-%%| fig-cap: "A source record is connected only when the evidence supports one pharmaceutical; uncertain cases remain visible for review."
-flowchart LR
-    A["Source record<br/>original name and context"] --> B["Compare known names,<br/>ingredients, and identifiers"]
-    B --> C{"One supported<br/>pharmaceutical?"}
-    C -- "Yes" --> D["Connect the record<br/>and keep its source evidence"]
-    C -- "Unclear" --> E["Needs human review"]
-    C -- "No" --> F["Keep unmatched for later"]
+::: {#fig-plain-matching}
+```{=html}
+<div class="dg"><div class="dg-ladder"><div class="dg-rung"><div class="dg-box"><div class="dg-t">Source record</div><div class="dg-x">original name and context</div></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">Compare</div><div class="dg-x">known names, ingredients, and identifiers</div></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">One supported pharmaceutical?</div></div><div class="dg-side"><span class="dg-sl">yes →</span><span class="dg-so">Connect, and keep the source evidence</span></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-box dg-end"><div class="dg-t">Unclear, or no match</div><div class="dg-x">goes to review, or stays unmatched for later</div></div></div></div>
 ```
+
+**How a source record is connected.** A source record is connected only when the evidence supports one pharmaceutical; uncertain cases remain visible for review.
+:::
 
 ## What counts as useful evidence
 
@@ -49,11 +46,15 @@ Identifiers can strengthen a match, but they are not interchangeable and they do
 
 ## Three reader-visible outcomes
 
+@tbl-integration-outcomes describes each outcome and what happens next.
+
 | Outcome | Meaning | What happens next |
 |---|---|---|
 | Connected | The available evidence supports one existing pharmaceutical. | The source record is published with its original values and matching evidence. |
 | Needs review | Several interpretations are plausible or evidence conflicts. | The record remains outside accepted evidence until reviewed. |
 | Unmatched | The evidence does not support a current connection. | The source record can be searched again after the registry or method improves. |
+
+: The three outcomes a reader can see for a source record {#tbl-integration-outcomes}
 
 Some sources may propose a new pharmaceutical candidate when their identity evidence meets a documented rule. A nonmatch by itself is never proof that a new pharmaceutical exists.
 
@@ -118,7 +119,7 @@ An accepted connection is an evidence decision made under the rules and data ava
 Suspected errors can be reported through the project's [issue tracker](https://github.com/souzajvp/ALIGN-drug-pipeline/issues/new).
 
 ::: {.page-paths}
-**Continue:** [What the ALIGN data contains](../data-model/index.qmd) · [Scope and limitations](../scope.qmd)
+**Continue:** What the ALIGN data contains · [Scope and limitations](../scope.qmd)
 
 <span class="technical-label">Technical detail</span> [Source-specific decision rules](../methods/source-rules.qmd) · [Validation and governance](../methods/validation-governance.qmd) · [Detailed integration cycle](../pipeline/process.qmd)
 :::

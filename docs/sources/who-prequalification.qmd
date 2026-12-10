@@ -18,18 +18,22 @@ Prequalification adds an international quality signal that cannot be inferred fr
 
 ## What is included in the pharmaceutical model
 
+@tbl-pq-included lists the WHO resources that enter the pharmaceutical model.
+
 | WHO resource | Plain-language meaning | Current capture | Model status |
 |---|---|---:|---|
 | [Active pharmaceutical ingredients](https://extranet.who.int/prequal/medicines/prequalified/active-pharmaceutical-ingredients) | Sources of the substance that produces the pharmaceutical effect | 189 rows captured March 2026 | <span class="status-current">Integrated</span> |
 | [Finished pharmaceutical products](https://extranet.who.int/prequal/medicines/prequalified/finished-pharmaceutical-products) | Final products such as a named tablet, solution, or combination | 667 rows captured March 2026 | <span class="status-current">Integrated</span> |
 
+: WHO prequalification resources in the pharmaceutical model {#tbl-pq-included}
+
 For these records, ALIGN retains the WHO identifier and detail URL, product type, original name, applicant, prequalification date, therapeutic area, dosage form, strength when available, and capture context.
 
 ## What is monitored separately
 
-WHO also publishes lists for [vaccines](https://extranet.who.int/prequal/vaccines/prequalified-vaccines), [vector-control products](https://extranet.who.int/prequal/vector-control-products/prequalified-product-list), [in-vitro diagnostics](https://extranet.who.int/prequal/vitro-diagnostics/prequalified/in-vitro-diagnostics), and [immunization devices](https://extranet.who.int/prequal/immunization-devices). ALIGN captures these as separate source datasets because their records and fields describe different kinds of products.
+WHO also publishes lists for [vaccines](https://extranet.who.int/prequal/vaccines/prequalified-vaccines), [vector-control products](https://extranet.who.int/prequal/vector-control-products/prequalified-product-list), [in-vitro diagnostics](https://extranet.who.int/prequal/vitro-diagnostics/prequalified/in-vitro-diagnostics), and [immunization devices](https://extranet.who.int/prequal/immunization-devices). ALIGN captures these as separate source datasets because their records and fields describe different kinds of products (@fig-who-pq-source-records).
 
-![Only active ingredients and finished pharmaceutical products enter the consolidated pharmaceutical model; four other product families are monitored separately.](../assets/figures/sources/who-pq-source-records.svg){#fig-who-pq-source-records fig-alt="Horizontal bars compare WHO prequalification source rows and identify active ingredients and finished products as included in the pharmaceutical model while vaccines, diagnostics, vector-control products, and immunization devices remain separate." width="100%"}
+![**WHO prequalification records by product family.** Only active ingredients and finished pharmaceutical products enter the consolidated pharmaceutical model; four other product families are monitored separately.](../assets/figures/sources/who-pq-source-records.svg){#fig-who-pq-source-records fig-alt="Horizontal bars compare WHO prequalification source rows and identify active ingredients and finished products as included in the pharmaceutical model while vaccines, diagnostics, vector-control products, and immunization devices remain separate." width="100%"}
 
 ## What this evidence does not mean
 
@@ -44,5 +48,5 @@ WHO also publishes lists for [vaccines](https://extranet.who.int/prequal/vaccine
 ::: {.page-paths}
 **Related:** [How prequalification evidence is connected](../integration/index.qmd#who-prequalification) · [National marketing authorization](national-marketing-authorization.qmd)
 
-<span class="technical-label">Technical detail</span> [WHO prequalification decision rules](../methods/source-rules.qmd#who-prequalification) · [`product_qualification` table](../data-model/tables/product_qualification.qmd)
+<span class="technical-label">Technical detail</span> [WHO prequalification decision rules](../methods/source-rules.qmd#who-prequalification) · `product_qualification` table
 :::

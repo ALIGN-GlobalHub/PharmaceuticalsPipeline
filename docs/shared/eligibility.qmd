@@ -1,0 +1,67 @@
+---
+title: "Eligibility"
+description: "Which health products ALIGN tracks: one set of rules shared by the pharmaceutical, vaccine, and device pipelines."
+---
+
+<span class="technical-label">Shared method</span>
+
+ALIGN uses **one set of eligibility rules** for all three pipelines. A product is eligible when it answers yes to three questions. The pipelines differ only in the kind of product each one handles (@fig-eligibility).
+
+::: {#fig-eligibility}
+```{=html}
+<div class="dg"><div class="dg-ladder"><div class="dg-rung"><div class="dg-box"><div class="dg-t">Does it target a priority condition?</div><div class="dg-x">HIV, tuberculosis, malaria, or maternal, newborn and child health</div></div><div class="dg-side"><span class="dg-sl">no →</span><span class="dg-so">Not eligible, kept on record</span></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">Is it far enough along?</div><div class="dg-x">Phase II or later</div></div><div class="dg-side"><span class="dg-sl">no →</span><span class="dg-so">Not eligible, kept on record</span></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">Is it a product type ALIGN covers?</div><div class="dg-x">pharmaceutical, vaccine, or device</div></div><div class="dg-side"><span class="dg-sl">no →</span><span class="dg-so">Not eligible, kept on record</span></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-box dg-end"><div class="dg-t">Eligible</div><div class="dg-x">handled by the pharmaceutical, vaccine, or device pipeline</div></div></div></div>
+```
+
+**The three eligibility questions.** The same three questions decide eligibility in every pipeline. The product type then decides which pipeline handles it.
+:::
+
+## 1. A priority condition
+
+The product targets at least one of four condition families (@tbl-condition-families):
+
+| Condition family | Includes |
+|---|---|
+| **HIV** | HIV-1, HIV-2, AIDS |
+| **Tuberculosis** | Active and latent TB, and drug-resistant forms (MDR, XDR, rifampicin-resistant) |
+| **Malaria** | All human *Plasmodium* species |
+| **Maternal, newborn and child health** | Pre-eclampsia, postpartum haemorrhage, preterm birth, fetal growth restriction, neonatal conditions, childhood diarrhoea, pneumonia, malnutrition, stunting and wasting |
+
+: Priority condition families and what each includes {#tbl-condition-families}
+
+For trials, this is checked against the conditions the study itself reports, not against words in its title. The full list of search terms is on the [clinical trial scan](clinical-trials-scan.qmd) page.
+
+## 2. Far enough along
+
+The product has reached **Phase II or later**. ALIGN accepts any of these as evidence:
+
+- a Phase II, III, or IV clinical trial (studies that combine Phase I and II also count);
+- a development stage reported by a trusted source, such as "late development", "human safety and efficacy", or "regulatory approval"; or
+- WHO prequalification, or a national marketing authorization.
+
+Earlier-stage products, and products whose stage is unknown, aren't eligible. They stay on record so they can be reconsidered later.
+
+## 3. A product type ALIGN covers
+
+@tbl-product-types shows which pipeline handles each product type.
+
+| Product type | Pipeline |
+|---|---|
+| Small-molecule drugs, biologics (such as monoclonal antibodies), and microbicides | [Pharmaceuticals](../pharmaceuticals/index.qmd) |
+| Vaccines | Vaccines |
+| Medical devices, including vaginal rings and vector-control devices | Devices |
+| Diagnostics | [Pharmaceuticals](../pharmaceuticals/index.qmd) |
+| Behavioral programmes | Outside ALIGN's scope |
+
+: Product types ALIGN covers, and the pipeline that handles each {#tbl-product-types}
+
+All three pipelines apply the same three questions, so a product is judged the same way whichever pipeline handles it.
+
+The product type comes from the source that nominated the product. When the pipeline's own evidence contradicts it (for example, a "device" that turns out to be a pharmaceutical), the record is flagged for review rather than silently moved.
+
+## Never silently dropped
+
+An ineligible entry is never deleted. It stays in the run's records with the rule that excluded it, so anyone can see what was left out and why. The selected and excluded entries always add up to the full input.
+
+::: {.page-paths}
+**Related:** [Two ways in](entry-points.qmd) · [Clinical trial scan](clinical-trials-scan.qmd) · [How links are reviewed](adjudication.qmd)
+:::

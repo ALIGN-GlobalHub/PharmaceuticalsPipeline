@@ -35,7 +35,7 @@ A normalized equality can generate a candidate. It is accepted only when the sou
 
 Identifiers are not synonyms. They are keys issued by systems with different scopes:
 
-- ATC classifies medicines through therapeutic and chemical groupings;
+- ATC classifies pharmaceuticals through therapeutic and chemical groupings;
 
 - RxCUI identifies an RxNorm clinical-drug concept;
 

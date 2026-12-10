@@ -18,13 +18,19 @@ Authorization evidence helps distinguish a policy priority from a product that a
 
 ## Current captured scope
 
+@tbl-nma-scope lists the national registers and what one row represents in each.
+
 | Country | Authority and database | Current ALIGN capture | What one row represents |
 |---|---|---|---|
 | Kenya | Pharmacy and Poisons Board public registered-products database | 2,528 source rows captured March 2026 | A registered-product entry in the public interface |
 | South Africa | SAHPRA registered health-products database | 20,838 pharmaceutical rows captured March 2026 | An application or licence record with product details |
 | Senegal | ARP list of marketing authorizations | 7,458 source rows captured March 2026 | An authorization entry with product and presentation information |
 
-![Captured row volumes differ because each authority publishes a different register and level of detail.](../assets/figures/sources/national-authorization-records.svg){#fig-national-authorization-records fig-alt="Horizontal bars show captured source-row counts for SAHPRA, Senegal ARP, and Kenya PPB; the rows are not directly comparable." width="100%"}
+: National registers captured by ALIGN {#tbl-nma-scope}
+
+@fig-national-authorization-records compares the size of each register.
+
+![**Source rows in each national register.** Captured row volumes differ because each authority publishes a different register and level of detail.](../assets/figures/sources/national-authorization-records.svg){#fig-national-authorization-records fig-alt="Horizontal bars show captured source-row counts for SAHPRA, Senegal ARP, and Kenya PPB; the rows are not directly comparable." width="100%"}
 
 The counts are not measures of regulatory performance, market size, unique pharmaceuticals, or current availability.
 
@@ -55,5 +61,5 @@ From the [Liste des autorisations de mise sur le marché](https://arp.sn/liste-d
 ::: {.page-paths}
 **Related:** [How authorization records are connected](../integration/index.qmd#national-marketing-authorization) · [Essential Medicines Lists](essential-medicines-lists.qmd)
 
-<span class="technical-label">Technical detail</span> [National authorization decision rules](../methods/source-rules.qmd#national-marketing-authorization) · [`market_authorization` table](../data-model/tables/market_authorization.qmd)
+<span class="technical-label">Technical detail</span> [National authorization decision rules](../methods/source-rules.qmd#national-marketing-authorization) · `market_authorization` table
 :::

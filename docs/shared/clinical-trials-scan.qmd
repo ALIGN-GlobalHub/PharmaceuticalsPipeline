@@ -1,0 +1,87 @@
+---
+title: "Clinical trial scan"
+description: "How ALIGN scans ClinicalTrials.gov for products being studied in the conditions it covers, and which studies it keeps."
+---
+
+<span class="technical-label">Shared method</span>
+
+The broad scan answers one question: **which products are being tested in mid- or late-stage clinical trials for the conditions ALIGN covers?** It searches ClinicalTrials.gov, the largest public registry of clinical studies, keeps the studies that meet a fixed set of rules, and reads off the products each study is testing. Those products then become candidates for the pipeline.
+
+## The scan as a funnel
+
+@fig-scan-funnel shows the checks every study passes through, in order.
+
+::: {#fig-scan-funnel}
+```{=html}
+<div class="dg"><div class="dg-ladder"><div class="dg-rung"><div class="dg-box"><div class="dg-t">Search ClinicalTrials.gov</div><div class="dg-x">for every condition term</div></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">Remove duplicates</div><div class="dg-x">one study can match many terms</div></div><div class="dg-side"><span class="dg-sl">removed</span><span class="dg-so">duplicates</span></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">Remove behavioral programmes</div><div class="dg-x">counselling, education and similar</div></div><div class="dg-side"><span class="dg-sl">removed</span><span class="dg-so">behavioral</span></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">Keep Phase II, III and IV</div><div class="dg-x">earlier phases are set aside</div></div><div class="dg-side"><span class="dg-sl">removed</span><span class="dg-so">too early</span></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">Keep recent studies</div><div class="dg-x">started within the time window</div></div><div class="dg-side"><span class="dg-sl">removed</span><span class="dg-so">too old</span></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-rung"><div class="dg-box"><div class="dg-t">Confirm the condition</div><div class="dg-x">using the study's own condition labels</div></div><div class="dg-side"><span class="dg-sl">removed</span><span class="dg-so">out of scope</span></div></div><div class="dg-down" aria-hidden="true">↓</div><div class="dg-box dg-end"><div class="dg-t">Eligible studies</div><div class="dg-x">the products they test become candidates</div></div></div></div>
+```
+
+**The clinical trial scan as a funnel.** Each study passes through the same checks in the same order. The pipeline records how many studies leave the funnel at each step.
+:::
+
+Every run reports the number of studies at each step. These counts show where candidates were lost, and they make one run comparable with the next.
+
+## The conditions searched
+
+ALIGN covers four condition families. Each family is searched with a curated list of terms, including common abbreviations, spelling variants, and drug-resistant forms (@tbl-condition-terms).
+
+| Family | Terms searched |
+|---|---|
+| **Tuberculosis** | tuberculosis, TB, MDR-TB, XDR-TB, RR-TB, drug-resistant TB, multidrug-resistant TB, rifampicin- and rifampin-resistant TB, latent TB, active TB |
+| **HIV** | HIV, HIV-1, HIV-2, HIV infection(s), HIV/AIDS, AIDS, human immunodeficiency virus, acquired immunodeficiency syndrome |
+| **Malaria** | malaria; *Plasmodium falciparum*, *vivax*, *malariae*, *ovale*, and *knowlesi*; falciparum and vivax infection |
+| **Maternal, newborn and child health** | pre-eclampsia and eclampsia, postpartum, preterm, perinatal, fetal and foetal, growth restriction, diarrhoea and dysentery, pneumonia, malnutrition, stunting, wasting, maternal, neonatal, newborn, infant, child health, childhood, toddler, pregnancy, obstetric, maternity, paediatric |
+
+: Condition families and the terms searched for each {#tbl-condition-terms}
+
+## Which studies are kept
+
+@tbl-scan-rules sets out each rule and why it matters.
+
+| Rule | Why it matters |
+|---|---|
+| **Phase II or later** | Focuses on products close enough to use that they matter for planning |
+| **No behavioral intervention** | ALIGN tracks products, not counselling or education programmes |
+| **Started recently enough** (by default, within the last two calendar years) | This is horizon scanning, not a historical census |
+| **The study's own condition labels confirm the scope** | A search can match words in a study's title or keywords. Only the conditions the study itself reports are trusted. |
+
+: Rules a study must meet to be kept {#tbl-scan-rules}
+
+### A worked example
+
+Suppose the search for *"postpartum"* returns three studies (@tbl-scan-example):
+
+| Study | Phase | Interventions | Reported conditions | Kept? |
+|---|---|---|---|---|
+| A | Phase III | Heat-stable carbetocin | Postpartum haemorrhage | **Yes.** Every rule is met. |
+| B | Phase III | Community health-worker counselling | Postpartum depression | **No.** It is a behavioral programme. |
+| C | Phase I | Experimental uterotonic | Postpartum haemorrhage | **No.** It is earlier than Phase II. |
+
+: Three illustrative postpartum studies checked against the rules {#tbl-scan-example}
+
+*The studies above are illustrative examples, not real records.*
+
+Study A then contributes "heat-stable carbetocin" as a candidate product, together with any other names the study reports for it. The pipeline still has to decide whether that name matches a product ALIGN already knows. A trial can suggest a product, but it never creates one on its own authority.
+
+## From studies to products
+
+One scan serves all three pipelines, with the same condition terms and the same rules. Each pipeline then takes only the kinds of intervention it handles (@tbl-scan-interventions):
+
+| Pipeline | Interventions it takes from the scan |
+|---|---|
+| Pharmaceuticals | Drugs, biologicals, combination products, and genetic interventions |
+| Vaccines | Biological products that are vaccines |
+| Devices | Devices |
+
+: Interventions each pipeline takes from the shared scan {#tbl-scan-interventions}
+
+Placebos are set aside, but they stay on record.
+
+## Searching in the other direction
+
+The pipelines also search the registry for products they already know, by name. That is a different job. It gathers evidence about a known product rather than finding new candidates. The same caution applies: a study is linked only when it actually tests that product, in a condition within ALIGN's scope.
+
+::: {.page-paths}
+**Related:** [Two ways in](entry-points.qmd) · [How links are reviewed](adjudication.qmd)
+
+:::

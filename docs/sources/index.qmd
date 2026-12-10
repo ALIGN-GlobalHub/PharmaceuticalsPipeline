@@ -7,6 +7,8 @@ No single database can describe a pharmaceutical from identity through policy, a
 
 ## Source catalogue
 
+@tbl-source-catalogue starts from the question a reader has, and points to the source that answers it.
+
 | Reader's question | Evidence source | Current ALIGN status |
 |---|---|---|
 | What names and identifiers help recognize the pharmaceutical? | [DrugBank](drugbank.qmd) | <span class="status-current">Identity reference</span> Licensed baseline |
@@ -16,6 +18,8 @@ No single database can describe a pharmaceutical from identity through policy, a
 | Has WHO assessed an ingredient or finished product? | [WHO prequalification](who-prequalification.qmd) | <span class="status-current">Integrated</span> API and finished products <span class="status-monitored">Separate</span> other families |
 | How is the pharmaceutical being studied? | [ClinicalTrials.gov](clinical-trials.qmd) | <span class="status-current">Selected set</span> Phase II or later |
 | Where does a partner initiative place it in development? | [Impact Global Health](impact-global-health.qmd) | <span class="status-current">Collaboration</span> Pharmaceutical overlap |
+
+: Evidence sources, by the question each answers {#tbl-source-catalogue}
 
 ## Why the sources remain separate
 
@@ -52,5 +56,5 @@ Where available, ALIGN retains the publisher, source name, record URL or identif
 ::: {.page-paths}
 **Continue:** [How ALIGN connects records](../integration/index.qmd) · [Scope and limitations](../scope.qmd)
 
-<span class="technical-label">Technical detail</span> [Source-specific decision rules](../methods/source-rules.qmd) · [Table dictionary](../data-model/tables/index.qmd)
+<span class="technical-label">Technical detail</span> [Source-specific decision rules](../methods/source-rules.qmd) · Table dictionary
 :::

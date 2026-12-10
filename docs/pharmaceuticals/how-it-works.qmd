@@ -1,0 +1,90 @@
+---
+title: "Pharmaceuticals: how it works"
+description: "The pharmaceutical pipeline step by step, from the nominated list to the Global Hub, with a worked example."
+---
+
+<span class="technical-label">How it works</span>
+
+@fig-pharma-flow shows the five stages of the pharmaceutical pipeline, the outside sources each stage uses, and where a person or an AI model takes part.
+
+::: {#fig-pharma-flow}
+![](../assets/figures/pharma/pharma_process_overview.svg){fig-alt="Flowchart of the ALIGN pharmaceutical pipeline in five stages: start with a list of names, confirm what each pharmaceutical is, gather the evidence, classify each use, and publish."}
+
+**How ALIGN tracks a pharmaceutical, from a nominated name to the Global Hub.** Each stage adds information from outside data sources. Uncertain matches go to a person, and nothing is silently dropped. Click the figure to enlarge it.
+:::
+
+## 1. Start with a list of names
+
+The pipeline starts from a list of pharmaceuticals that funders, partners and ALIGN's own horizon scanning have asked it to track, each with the disease it was put forward for. The [clinical trial scan](../shared/clinical-trials-scan.qmd) can propose more candidates.
+
+Before any matching, each name is screened for problems that would cause wrong matches later: a disease written into the name ("Pravastatin - PE/E"), a lab code in brackets ("Sutezolid (PNU-100480)"), several products in one line, or a product that is not a pharmaceutical. Problems are flagged for review, and no row is removed. The result is a register with one entry per product, each linked back to the names it came from.
+
+## 2. Confirm what each pharmaceutical is
+
+**Match to the official generic name.** Each name, and each ingredient of a combination, is looked up in the WHO list of International Nonproprietary Names (INN). When WHO has no exact match, DrugBank's list of alternative names is used as a backup, so that "aspirin" finds *acetylsalicylic acid*. A combination is matched one ingredient at a time and is recorded as complete only when every ingredient has its INN. A link based only on similar spelling is never accepted, and uncertain cases go to [review](../shared/adjudication.qmd).
+
+**Group duplicates of the same pharmaceutical.** Rows that turn out to be the same pharmaceutical are grouped into one pharmaceutical, and the diseases in their names become its uses. Brand and generic names for the same product are grouped the same way. A distinct formulation, such as a dispersible tablet, stays a separate product linked to its pharmaceutical. Every grouping is a proposal until a person accepts it.
+
+**Add standard drug codes.** Once a pharmaceutical has its official name, its codes are added through that name: DrugBank, UNII, ChEMBL and ATC from DrugBank, and RxNorm from the US National Library of Medicine. These codes connect each pharmaceutical to other databases and registries.
+
+## 3. Gather the evidence
+
+Each source is captured as a dated snapshot, and then matched to the confirmed pharmaceuticals:
+
+- **Clinical trials.** ClinicalTrials.gov is searched with each pharmaceutical's official, brand and other known names. A trial is linked only if the pharmaceutical is the product being tested, for a disease ALIGN covers. When it is only a comparator or a background drug given to everyone, the trial is kept on record but not counted.
+- **Essential medicines lists.** The WHO Model List and the Kenya, South Africa and Senegal lists. Each listing is recorded with its list and edition, and a combination is recorded separately from its single ingredients.
+- **Marketing approvals.** The US FDA, WHO prequalification and the national regulators in Kenya (PPB), South Africa (SAHPRA) and Senegal (ARP). Register entries often mix the name, strength and form in one line, so unusual entries always go to review. An FDA link needs the complete ingredient list to match.
+
+A gap is always recorded as *not found* or *not checked*, never as absent. See [coverage states](results.qmd#coverage-present-not-found-and-not-checked-are-different).
+
+## 4. Classify each use
+
+The Hub shows **product–use combinations**: a pharmaceutical together with the disease it is used for or studied in. The disease comes from the nomination and from the conditions of the accepted trials. It is not chosen by the AI model.
+
+An AI-assisted step, run on a secure institutional server, then labels each use, from the evidence for that pharmaceutical and its trials (@tbl-pharma-labels).
+
+| Label | Values |
+|---|---|
+| Type of use | Treatment, prevention, diagnosis or screening, monitoring, supportive care, or unclear |
+| Product category | Small-molecule drug, biologic, microbicide, and the other ALIGN product types |
+| Age groups | Every Global Burden of Disease (GBD) age group that overlaps the trial's eligible ages, or all ages |
+| Access archetype | The Portfolio-to-Impact (P2I) archetype: new chemical entity, repurposed drug, biologic, and so on |
+
+: The labels the AI-assisted step gives each use {#tbl-pharma-labels}
+
+Each label is stored with the model's confidence and its reasoning, and a reviewer can add a review tag and a risk note to any use. Uses whose evidence has not changed keep their earlier labels.
+
+## 5. Publish
+
+Each release is frozen as a new, dated version with its checks and a full record of its sources, and earlier versions are never edited. The Global Hub dashboard shows the latest release. The shared online database is planned to hold the same release. See [About the Global Hub](../hub/index.qmd).
+
+## Recent improvements
+
+The pipeline was improved in December 2026 to fix problems found when checking earlier results (@tbl-pharma-improvements). These changes will appear on the Hub with the next release.
+
+| Improvement | What it changes for readers |
+|---|---|
+| Official names for every ingredient | Many more pharmaceuticals are now recognized under their official WHO name, including combinations and names written with a disease or a lab code. |
+| Grouping duplicates | The same pharmaceutical no longer appears as several products. Each grouping is checked by a person. |
+| More standard codes | More pharmaceuticals carry codes that connect them to other databases, such as DrugBank, UNII, ChEMBL, ATC and RxNorm. |
+| Trial roles | A trial counts as evidence only when the pharmaceutical is the one being tested. Trials where it is a comparison or background treatment are kept on record but not counted. |
+| Wrong-drug trial matches | Trials that list several drugs under one name no longer link to the wrong pharmaceutical. |
+| Disease scope of trials | Words like "pediatric" alone no longer make a trial count as child health, so unrelated trials, such as childhood cancer trials, are left out. |
+| A fresh trial search | Every pharmaceutical was searched again on ClinicalTrials.gov with the corrected names. |
+
+: Improvements made to the pharmaceutical pipeline in December 2026 {#tbl-pharma-improvements}
+
+## A worked example
+
+@fig-pharma-journey follows one nominated pharmaceutical, pravastatin, through every stage, using the evidence ALIGN currently holds for it.
+
+::: {#fig-pharma-journey}
+![](../assets/figures/pharma/pharma_product_timeline.svg){fig-alt="Timeline of pravastatin through the pipeline: four nominated rows become one pharmaceutical with 35 names, 5 standard codes, 8 trials and 3 Hub entries."}
+
+**One pharmaceutical's journey: what its record holds after each step.** Four nominated rows for pravastatin become one pharmaceutical with three uses, 35 known names, five standard codes and eight trials. Two more trials use it only as a comparator or background drug, so they are set aside.
+:::
+
+::: {.page-paths}
+**Next:** [Results](results.qmd)
+
+:::

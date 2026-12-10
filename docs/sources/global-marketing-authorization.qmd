@@ -22,12 +22,18 @@ WHO-Listed Authority status applies to an evaluated scope. It should not be read
 
 ## Current captured scope
 
+@tbl-gma-scope lists the reference authorities and what one record represents.
+
 | Authority | Database | Current status | What one record represents |
 |---|---|---|---|
 | U.S. FDA | Drugs@FDA through openFDA | Integrated source snapshot updated 12 August 2026 | An FDA application containing one or more product records |
 | Other WHO-Listed Authorities | To be assessed individually | Planned | Scope will depend on each authority's accessible registration data |
 
-![The current global authorization framework contains FDA application records; other authorities remain planned.](../assets/figures/sources/global-authorization-fda.svg){#fig-global-authorization-fda fig-alt="A coverage panel states that FDA is the only currently integrated reference-authority source and that additional WHO-Listed Authorities are planned." width="100%"}
+: Reference authorities captured by ALIGN {#tbl-gma-scope}
+
+@fig-global-authorization-fda summarizes reference-authority coverage.
+
+![**Reference-authority coverage.** FDA is the integrated reference authority, within the wider WHO-Listed Authority framework.](../assets/figures/sources/global-authorization-fda.svg){#fig-global-authorization-fda fig-alt="A coverage panel states that FDA is the only currently integrated reference-authority source and that additional WHO-Listed Authorities are planned." width="100%"}
 
 Application counts are not counts of unique pharmaceuticals. One application can contain several product records and submissions.
 
@@ -66,5 +72,5 @@ The current [WHO list of WHO-Listed Authorities](https://www.who.int/publication
 ::: {.page-paths}
 **Related:** [How reference-authority evidence is connected](../integration/index.qmd#global-marketing-authorization) · [National marketing authorization](national-marketing-authorization.qmd)
 
-<span class="technical-label">Technical detail</span> [Reference-authority decision rules](../methods/source-rules.qmd#global-marketing-authorization) · [`fda_applications` table](../data-model/tables/fda_applications.qmd)
+<span class="technical-label">Technical detail</span> [Reference-authority decision rules](../methods/source-rules.qmd#global-marketing-authorization) · `fda_applications` table
 :::
