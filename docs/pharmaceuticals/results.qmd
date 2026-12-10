@@ -52,14 +52,14 @@ Some evidence could not be checked in time for this release. It is kept, not dis
 
 ## The next release
 
-The next release is in preparation. It will include the [recent improvements](how-it-works.qmd#recent-improvements) to the pipeline: more pharmaceuticals recognized under their official names, duplicates grouped into one, and trial links that count only trials where the pharmaceutical is being tested. Because of these changes, some pharmaceuticals and uses will appear, merge or drop out compared with the October release. Until it is published, the Hub shows the October 2026 release.
+The next release is in preparation. Until it is published, the Hub shows the October 2026 release. Each release is a new, dated version, so the numbers above will change with it.
 
 ## Reading the results
 
 - A product can appear several times, once for each use. Count distinct products, not rows, when you want the number of products.
 - Dates are shown only when the source gave one. ALIGN never makes up a day or month.
 - A missing trial link does not mean there are no trials.
-- From the next release, a trial where the pharmaceutical is only a comparison or background treatment is kept on record, but it does not count towards the pharmaceutical's trial evidence or its milestone dates.
+- A trial where the pharmaceutical is only a comparison or background treatment is kept on record, but it does not count towards the pharmaceutical's trial evidence or its milestone dates.
 
 ::: {.page-paths}
 **Related:** [How it works](how-it-works.qmd) · [About the Global Hub](../hub/index.qmd)

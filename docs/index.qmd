@@ -61,7 +61,7 @@ Evidence about health products is scattered. A pharmaceutical, vaccine, or devic
   <a class="pipeline-card is-pharma" href="pharmaceuticals/how-it-works.html">
     <span class="pc-name">How it works</span>
     <dl><dt>Stages</dt><dd>names, identity, evidence, classification, publication</dd>
-    <dt>Recent improvements</dt><dd>official names for every ingredient, duplicates grouped, clearer trial links</dd>
+    <dt>Key steps</dt><dd>official names for every ingredient, duplicates grouped, trial roles checked</dd>
     <dt>Worked example</dt><dd>pravastatin, from four rows to one pharmaceutical</dd></dl>
     <span class="pc-more">See the pipeline step by step</span>
   </a>

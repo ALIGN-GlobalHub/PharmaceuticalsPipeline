@@ -7,10 +7,10 @@ description: "The pharmaceutical pipeline step by step, from the nominated list 
 
 @fig-pharma-flow shows the five stages of the pharmaceutical pipeline, the outside sources each stage uses, and where a person or an AI model takes part.
 
-::: {#fig-pharma-flow}
-![](../assets/figures/pharma/pharma_process_overview.svg){fig-alt="Flowchart of the ALIGN pharmaceutical pipeline in five stages: start with a list of names, confirm what each pharmaceutical is, gather the evidence, classify each use, and publish."}
+::: {#fig-pharma-flow .column-page-right}
+![](../assets/figures/pharma/pharma_process_overview.png){fig-alt="Flowchart of the ALIGN pharmaceutical pipeline in five stages: start with a list of names, confirm what each pharmaceutical is, gather the evidence, classify each use, and publish."}
 
-**How ALIGN tracks a pharmaceutical, from a nominated name to the Global Hub.** Each stage adds information from outside data sources. Uncertain matches go to a person, and nothing is silently dropped. Click the figure to enlarge it.
+**How ALIGN tracks a pharmaceutical, from a nominated name to the Global Hub.** Each stage adds information from outside data sources. Uncertain matches go to a person, and nothing is silently dropped. Click the figure to enlarge it, or [open it full size](../assets/figures/pharma/pharma_process_overview.svg).
 :::
 
 ## 1. Start with a list of names
@@ -58,30 +58,14 @@ Each label is stored with the model's confidence and its reasoning, and a review
 
 Each release is frozen as a new, dated version with its checks and a full record of its sources, and earlier versions are never edited. The Global Hub dashboard shows the latest release. The shared online database is planned to hold the same release. See [About the Global Hub](../hub/index.qmd).
 
-## Recent improvements
-
-The pipeline was improved in December 2026 to fix problems found when checking earlier results (@tbl-pharma-improvements). These changes will appear on the Hub with the next release.
-
-| Improvement | What it changes for readers |
-|---|---|
-| Official names for every ingredient | Many more pharmaceuticals are now recognized under their official WHO name, including combinations and names written with a disease or a lab code. |
-| Grouping duplicates | The same pharmaceutical no longer appears as several products. Each grouping is checked by a person. |
-| More standard codes | More pharmaceuticals carry codes that connect them to other databases, such as DrugBank, UNII, ChEMBL, ATC and RxNorm. |
-| Trial roles | A trial counts as evidence only when the pharmaceutical is the one being tested. Trials where it is a comparison or background treatment are kept on record but not counted. |
-| Wrong-drug trial matches | Trials that list several drugs under one name no longer link to the wrong pharmaceutical. |
-| Disease scope of trials | Words like "pediatric" alone no longer make a trial count as child health, so unrelated trials, such as childhood cancer trials, are left out. |
-| A fresh trial search | Every pharmaceutical was searched again on ClinicalTrials.gov with the corrected names. |
-
-: Improvements made to the pharmaceutical pipeline in December 2026 {#tbl-pharma-improvements}
-
 ## A worked example
 
 @fig-pharma-journey follows one nominated pharmaceutical, pravastatin, through every stage, using the evidence ALIGN currently holds for it.
 
-::: {#fig-pharma-journey}
-![](../assets/figures/pharma/pharma_product_timeline.svg){fig-alt="Timeline of pravastatin through the pipeline: four nominated rows become one pharmaceutical with 35 names, 5 standard codes, 8 trials and 3 Hub entries."}
+::: {#fig-pharma-journey .column-page-right}
+![](../assets/figures/pharma/pharma_product_timeline.png){fig-alt="Timeline of pravastatin through the pipeline: four nominated rows become one pharmaceutical with 35 names, 5 standard codes, 8 trials and 3 Hub entries."}
 
-**One pharmaceutical's journey: what its record holds after each step.** Four nominated rows for pravastatin become one pharmaceutical with three uses, 35 known names, five standard codes and eight trials. Two more trials use it only as a comparator or background drug, so they are set aside.
+**One pharmaceutical's journey: what its record holds after each step.** Four nominated rows for pravastatin become one pharmaceutical with three uses, 35 known names, five standard codes and eight trials. Two more trials use it only as a comparator or background drug, so they are set aside. Click the figure to enlarge it, or [open it full size](../assets/figures/pharma/pharma_product_timeline.svg).
 :::
 
 ::: {.page-paths}

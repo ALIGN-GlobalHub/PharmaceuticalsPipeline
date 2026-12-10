@@ -19,7 +19,7 @@ description: "How the ALIGN pharmaceutical pipeline decides what counts as one p
 The pharmaceutical pipeline turns a long list of nominated pharmaceuticals into one traceable profile per pharmaceutical, with every piece of evidence linked to its source. Its main features are summarized in @tbl-pharma-facts.
 
 ::: {.hero-panel}
-**Recent improvements.** Every pharmaceutical is now checked against the official WHO name of each of its ingredients, and different names for the same pharmaceutical are grouped together. Trial links now show whether the pharmaceutical is the one being tested, or only a comparison or background treatment. See [recent improvements](how-it-works.qmd#recent-improvements).
+**In short.** Every pharmaceutical is checked against the official WHO name of each of its ingredients, and different names for the same pharmaceutical are grouped together. A trial counts as evidence only when the pharmaceutical is the one being tested, not when it is a comparison or background treatment. See [how it works](how-it-works.qmd).
 :::
 
 ## What counts as one pharmaceutical
